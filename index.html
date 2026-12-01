@@ -496,6 +496,10 @@ body.lb-open .mbar,body.lb-open #prog,body.lb-open #dotc,body.lb-open #glow{disp
 .chip.loc{display:inline-flex;align-items:center;gap:7px;background:rgba(0,0,0,.06)!important;border-color:rgba(0,0,0,.08)!important;color:var(--text)!important}
 body.dark .chip.loc{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.16)!important}
 .chip.loc .flag{border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex:none}
+
+/* stop sideways panning on phones: reveal vertically, never past the screen edge */
+@media(max-width:820px){.rv-l,.rv-r{translate:0 40px}.rv-l.in,.rv-r.in{translate:0 0}}
+body{overflow-x:clip}
 </style>
 <style>
 .h2r .phone{height:auto;aspect-ratio:9/16;pointer-events:auto}
