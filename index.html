@@ -29,11 +29,11 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .links a:hover{color:var(--text)}
 .btn{display:inline-block;white-space:nowrap;padding:13px 24px;border-radius:10px;font-weight:600;font-size:15px;transition:.2s}
 .btn-p{background:var(--accent);color:#000}
-.btn-p:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(2,196,99,.35)}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(10,40,25,.12)}
 .btn-g{border:1px solid var(--line)}
 .btn-g:hover{border-color:var(--muted)}
 .hero{padding:110px 0 90px;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;width:600px;height:600px;right:-150px;top:-150px;background:radial-gradient(circle,rgba(2,196,99,.18),transparent 65%)}
+
 .tag{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:var(--accent);margin-bottom:24px}
 .hero h1{font-size:clamp(40px,6vw,68px);max-width:820px}
 .hero h1 em{font-style:normal;color:var(--accent)}
@@ -66,7 +66,7 @@ section{padding:90px 0}
 .case a{display:inline-block;margin-top:18px;color:var(--accent);font-weight:600;font-size:15px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:s}
 .step{border-top:2px solid var(--line);padding-top:22px}
-.step:before{counter-increment:s;content:"0" counter(s);font-family:"Space Grotesk";font-size:14px;color:var(--accent)}
+
 .step h3{font-size:19px;margin:8px 0}
 .step p{color:var(--muted);font-size:15px}
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
@@ -102,13 +102,13 @@ nav{border-width:0 0 1px!important;border-radius:0}
 .card,.case{border-radius:28px!important;position:relative;overflow:hidden}
 .card:before,.case:before,.contact:before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
   background:radial-gradient(120% 60% at 0% 0%,rgba(255,255,255,.18),transparent 45%)}
-.card:hover{transform:translateY(-6px) scale(1.01);border-color:rgba(2,196,99,.5)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 20px 60px rgba(2,196,99,.18)}
+.card:hover{transform:translateY(-6px) scale(1.01);border-color:rgba(2,196,99,.5)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 20px 60px rgba(10,40,25,.12)}
 .contact{border-radius:36px!important;position:relative;overflow:hidden}
 .why div{border-radius:22px;border-left:1px solid rgba(255,255,255,.14)!important}
 .step{border-radius:22px;padding:26px!important;border-top:1px solid rgba(255,255,255,.14)!important}
 .tag{border-radius:99px;color:#fff!important}
 .btn{border-radius:99px!important}
-.btn-p{background:linear-gradient(180deg,#2BE086,#02C463)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 8px 30px rgba(2,196,99,.4)}
+.btn-p{background:linear-gradient(180deg,#2BE086,#02C463)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 8px 30px rgba(10,40,25,.12)}
 .btn-g{color:#fff}
 input,select,textarea{border-radius:16px!important}
 select option{background:#0F1512}
@@ -134,7 +134,7 @@ body{background:#F4F7F5;color:#0A0F0C}
   box-shadow:inset 0 1px 0 #fff,0 10px 40px rgba(10,40,25,.08)}
 nav{background:rgba(255,255,255,.6)!important}
 .card:before,.case:before,.contact:before{background:radial-gradient(120% 60% at 0% 0%,rgba(255,255,255,.7),transparent 45%)}
-.card:hover{box-shadow:inset 0 1px 0 #fff,0 20px 60px rgba(2,196,99,.18)}
+.card:hover{box-shadow:inset 0 1px 0 #fff,0 20px 60px rgba(10,40,25,.12)}
 .tag{color:#027A3E!important}
 .btn-g{color:#0A0F0C}
 .btn-p{color:#fff!important}
@@ -176,13 +176,13 @@ footer{background:rgba(255,255,255,.5)}
 .gal{margin-top:20px}
 .gal .tabs{display:inline-flex;gap:6px;padding:6px;border-radius:99px;background:rgba(255,255,255,.7);border:1px solid #fff;box-shadow:inset 0 1px 0 #fff,0 6px 20px rgba(10,40,25,.06);margin:14px 0 22px}
 .gal .tabs button{border:0;background:transparent;padding:9px 18px;border-radius:99px;font:600 14px Inter,sans-serif;color:var(--muted);cursor:pointer}
-.gal .tabs button.on{background:var(--accent);color:#fff;box-shadow:0 4px 14px rgba(2,196,99,.35)}
+.gal .tabs button.on{background:var(--accent);color:#fff;box-shadow:0 4px 14px rgba(10,40,25,.12)}
 .mgrid{display:grid;gap:16px}
 .mgrid.reels{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
 .mgrid.videos{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
 .mgrid.statics{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
 .mi{position:relative;border-radius:20px;overflow:hidden;cursor:pointer;background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(255,255,255,.4));border:1px solid #fff;box-shadow:0 10px 30px rgba(10,40,25,.1);transition:.25s}
-.mi:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(2,196,99,.2)}
+.mi:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,40,25,.12)}
 .reels .mi{aspect-ratio:9/16}.videos .mi{aspect-ratio:16/9}.statics .mi{aspect-ratio:1/1}
 .mi img,.mi video{width:100%;height:100%;object-fit:cover;display:block}
 .mi .play{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.75);backdrop-filter:blur(10px);font-size:18px;color:#0A0F0C;box-shadow:0 6px 20px rgba(0,0,0,.2)}
@@ -239,7 +239,7 @@ footer{background:rgba(255,255,255,.5)}
 .marq{margin-top:60px;overflow:hidden;padding:20px 0;border-top:1px solid rgba(0,0,0,.06);border-bottom:1px solid rgba(0,0,0,.06);background:rgba(255,255,255,.4);backdrop-filter:blur(10px);-webkit-mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.2) 3%,rgba(0,0,0,.6) 6%,#000 10%,#000 90%,rgba(0,0,0,.6) 94%,rgba(0,0,0,.2) 97%,transparent)}
 .mt{display:flex;gap:56px;width:max-content;animation:mq 30s linear infinite}
 .mt span{font-family:"Space Grotesk";font-size:22px;font-weight:600;color:#9AA39E;white-space:nowrap}
-.mt span:before{content:"✦  ";color:var(--accent)}
+
 @keyframes mq{to{transform:translateX(-50%)}}
 @media(max-width:900px){.h2grid{grid-template-columns:1fr;min-height:0}.h2r{height:460px;transform:scale(.85);transform-origin:top center}.dash{width:320px}}
 @media(max-width:520px){.h2r{display:none}}
@@ -256,14 +256,14 @@ footer{background:rgba(255,255,255,.5)}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;translate:none;scale:none}}
 
 /* ===== Interactive layer ===== */
-#glow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(2,196,99,.20),rgba(0,163,255,.08) 40%,transparent 65%);transition:opacity .4s;opacity:0}
-#dotc{position:fixed;left:0;top:0;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--accent);pointer-events:none;z-index:200;transition:width .2s,height .2s,margin .2s,background .2s;opacity:0}
-#dotc.big{width:46px;height:46px;margin:-23px 0 0 -23px;background:rgba(2,196,99,.18);border:1px solid rgba(2,196,99,.5)}
+
+
+
 .wrap,section,header,footer{position:relative;z-index:1}
 .tilt{transform-style:preserve-3d;will-change:transform}
-.tilt .glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.75),transparent 45%);mix-blend-mode:soft-light;z-index:3}
-.tilt:hover .glare{opacity:1}
-body.dark .tilt .glare{display:none}
+
+
+
 .card,.case,.step,.why div{transition:transform .25s ease-out,box-shadow .3s,border-color .3s}
 .core{position:relative;overflow:hidden}
 .core:after{content:"";position:absolute;inset:-2px;border-radius:30px;padding:2px;background:conic-gradient(from var(--a,0deg),transparent 0 60%,#02C463 75%,#00A3FF 85%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 5s linear infinite;pointer-events:none}
@@ -275,11 +275,11 @@ body.dark .tilt .glare{display:none}
 .chips2{display:flex;flex-wrap:wrap;gap:10px}
 .chips2 button{font:600 14px Inter,sans-serif;padding:11px 18px;border-radius:99px;cursor:pointer;color:var(--text);background:rgba(255,255,255,.7);border:1px solid #fff;box-shadow:inset 0 1px 0 #fff,0 4px 14px rgba(10,40,25,.06);transition:.2s}
 .chips2 button:hover{transform:translateY(-2px)}
-.chips2 button.on{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(2,196,99,.35)}
+.chips2 button.on{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(10,40,25,.12)}
 .pick-cta{margin-top:16px;font-size:14px;color:var(--muted)}
 .pick-cta b{color:var(--accent)}
 .hl{background:linear-gradient(transparent 62%,rgba(2,196,99,.25) 62%);padding:0 4px}
-@media(hover:none){#glow,#dotc{display:none}}
+@media(hover:none){}
 
 /* ===== Feature pack ===== */
 .gbox{border-radius:30px;padding:40px;background:linear-gradient(135deg,rgba(255,255,255,.82),rgba(255,255,255,.5));backdrop-filter:blur(26px) saturate(180%);-webkit-backdrop-filter:blur(26px) saturate(180%);border:1px solid #fff;box-shadow:inset 0 1px 0 #fff,0 20px 60px rgba(10,40,25,.1)}
@@ -299,7 +299,7 @@ body.dark .tilt .glare{display:none}
 .calc{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .sl{margin-bottom:24px}.sl label{display:flex;justify-content:space-between;font-weight:600;margin-bottom:10px}.sl label output{color:var(--accent);font-family:"Space Grotesk"}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:9px;background:linear-gradient(90deg,#02C463 var(--p,50%),rgba(0,0,0,.1) var(--p,50%))!important;padding:0!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important}
-input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #02C463;box-shadow:0 4px 12px rgba(2,196,99,.4);cursor:grab}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #02C463;box-shadow:0 4px 12px rgba(10,40,25,.12);cursor:grab}
 input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid #02C463;cursor:grab}
 .res{display:grid;gap:14px}
 .res div{padding:22px;border-radius:22px;background:rgba(255,255,255,.75);border:1px solid #fff}
@@ -367,13 +367,13 @@ body,nav,.card,.case,.gbox,.pbox,.fl,.step,.why div{transition:background-color 
 .dial{position:relative;width:380px;height:380px;--R:158px}
 .ring{position:absolute;inset:32px;border-radius:50%;border:2px dashed rgba(2,196,99,.4);animation:spinr 50s linear infinite}
 @keyframes spinr{to{transform:rotate(360deg)}}
-.sweep{position:absolute;inset:32px;border-radius:50%;background:conic-gradient(from -32deg,transparent 0,rgba(2,196,99,.45) 32deg,transparent 64deg);transform:rotate(var(--rot,0deg));transition:transform .8s cubic-bezier(.3,1.3,.5,1);-webkit-mask:radial-gradient(circle,transparent 36%,#000 37%);mask:radial-gradient(circle,transparent 36%,#000 37%)}
-.hub{position:absolute;inset:118px;border-radius:50%;display:grid;place-content:center;text-align:center;background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,255,255,.5));border:1px solid #fff;box-shadow:inset 0 1px 0 #fff,0 14px 40px rgba(2,196,99,.25)}
+
+.hub{position:absolute;inset:118px;border-radius:50%;display:grid;place-content:center;text-align:center;background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,255,255,.5));border:1px solid #fff;box-shadow:inset 0 1px 0 #fff,0 14px 40px rgba(10,40,25,.12)}
 .hub b{font-family:"Space Grotesk";font-size:34px;line-height:1;background:linear-gradient(90deg,#02C463,#00A3FF);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hub small{font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-top:4px}
 .nd{position:absolute;left:50%;top:50%;width:78px;height:78px;margin:-39px;border-radius:50%;cursor:pointer;display:grid;place-content:center;justify-items:center;gap:2px;color:var(--text);font:600 10.5px Inter,sans-serif;background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(255,255,255,.55));border:1px solid #fff;box-shadow:inset 0 1px 0 #fff,0 10px 26px rgba(10,40,25,.12);transform:rotate(var(--ang)) translateY(calc(-1*var(--R))) rotate(calc(-1*var(--ang)));transition:scale .3s,background .3s,color .3s,box-shadow .3s}
 .nd:hover{scale:1.08}
-.nd.on{scale:1.16;color:#fff;background:linear-gradient(180deg,#2BE086,#02C463);border-color:#2BE086;box-shadow:0 12px 34px rgba(2,196,99,.5)}
+.nd.on{scale:1.16;color:#fff;background:linear-gradient(180deg,#2BE086,#02C463);border-color:#2BE086;box-shadow:0 12px 34px rgba(10,40,25,.12)}
 .dinfo h3{font-size:clamp(24px,3vw,34px);margin:8px 0 10px}
 .dinfo p{color:var(--muted);font-size:17px;min-height:82px}
 .dprog{height:4px;border-radius:4px;background:rgba(0,0,0,.07);margin-top:22px;overflow:hidden}
@@ -384,7 +384,7 @@ body,nav,.card,.case,.gbox,.pbox,.fl,.step,.why div{transition:background-color 
 .cdots i{width:7px;height:7px;border-radius:50%;background:rgba(0,0,0,.15);transition:.3s}.cdots i.on{width:22px;background:var(--accent)}
 @media(max-width:820px){
  .dial-wrap{grid-template-columns:1fr;gap:26px;justify-items:center}
- .dial{width:310px;height:310px;--R:124px}.ring,.sweep{inset:30px}.hub{inset:98px}.hub b{font-size:26px}.nd{width:62px;height:62px;margin:-31px;font-size:10px}.nd svg{width:18px;height:18px}
+ .dial{width:310px;height:310px;--R:124px}.ring{inset:30px}.hub{inset:98px}.hub b{font-size:26px}.nd{width:62px;height:62px;margin:-31px;font-size:10px}.nd svg{width:18px;height:18px}
  .dinfo{width:100%}.dinfo p{min-height:0}
  #creative .grid,#services .grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -24px;padding:6px 24px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
  #creative .grid::-webkit-scrollbar,#services .grid::-webkit-scrollbar{display:none}
@@ -428,7 +428,7 @@ body.dark .mi .play,body.dark .mi .cap{color:#0A0F0C}
 .tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .tchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .tchip{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;padding:9px 14px;border-radius:99px;background:rgba(255,255,255,.75);border:1px solid #fff;box-shadow:0 4px 12px rgba(10,40,25,.06);transition:transform .2s,box-shadow .2s}
-.tchip:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(2,196,99,.22)}
+.tchip:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(10,40,25,.12)}
 .tchip img{height:18px;width:auto;display:block}
 body.dark .tchip{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);box-shadow:none}
 @media(max-width:1000px){.tgrid{grid-template-columns:repeat(2,1fr)}}
@@ -466,7 +466,7 @@ body.dark .ravg span{background:rgba(20,24,22,.9)}
 
 .soc{display:flex;gap:10px;flex-wrap:wrap}
 .soc a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:var(--text);background:rgba(255,255,255,.7);border:1px solid #fff;box-shadow:inset 0 1px 0 #fff,0 4px 14px rgba(10,40,25,.07);transition:.2s}
-.soc a:hover{transform:translateY(-3px);color:#fff;background:linear-gradient(180deg,#2BE086,#02C463);border-color:#2BE086;box-shadow:0 8px 22px rgba(2,196,99,.4)}
+.soc a:hover{transform:translateY(-3px);color:#fff;background:linear-gradient(180deg,#2BE086,#02C463);border-color:#2BE086;box-shadow:0 8px 22px rgba(10,40,25,.12)}
 body.dark .soc a{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);box-shadow:none;color:#F2F5F3}
 body.dark .soc a:hover{color:#06240F;background:linear-gradient(180deg,#2BE086,#02C463)}
 .cinfo .soc{margin-top:22px}
@@ -491,7 +491,7 @@ footer .wrap{align-items:center}
 .lbnav button:active{background:rgba(255,255,255,.3)}
 .lbyt{color:rgba(255,255,255,.75);font-size:13px;font-weight:600}
 body.lb-open{overflow:hidden}
-body.lb-open .mbar,body.lb-open #prog,body.lb-open #dotc,body.lb-open #glow{display:none!important}
+body.lb-open .mbar,body.lb-open #prog{display:none!important}
 
 .chip.loc{display:inline-flex;align-items:center;gap:7px;background:rgba(0,0,0,.06)!important;border-color:rgba(0,0,0,.08)!important;color:var(--text)!important}
 body.dark .chip.loc{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.16)!important}
@@ -516,10 +516,34 @@ body{overflow-x:clip}
   body>nav .logo{display:flex;align-items:center}
   body>nav .logo img{height:50px!important;width:auto;max-width:40vw;object-fit:contain}
 }
-</style><link rel="canonical" href="https://thescaleup360.com/"><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:site_name" content="The ScaleUp 360"><meta property="og:title" content="The ScaleUp 360 | Performance marketing for online brands"><meta property="og:description" content="Paid media, websites, creative production and automation for growing businesses."><meta property="og:url" content="https://thescaleup360.com/"><meta property="og:image" content="https://thescaleup360.com/media/brand/social.jpg"><meta name="twitter:card" content="summary_large_image"><style>.mmenu .x{display:grid;place-items:center;padding:0;line-height:1;width:44px;height:44px;border-radius:50%;background:#e2eee6;color:#10271c}body.dark .mmenu .x{background:#293a31;color:white}.mbar{background:#f4faf6!important}.mbar .a2{background:#d6eee0;color:#074d32}body.dark .mbar{background:#15251c!important}body.dark .mbar .a2{background:#253e30}#services li:has(a)::before{content:none}#services{padding-bottom:32px}#creative{padding-top:32px}#faq details{padding:14px 0;border-bottom:1px solid var(--line)}#faq summary{cursor:pointer;font-weight:650}</style></head>
+</style><link rel="canonical" href="https://thescaleup360.com/"><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:site_name" content="The ScaleUp 360"><meta property="og:title" content="The ScaleUp 360 | Performance marketing for online brands"><meta property="og:description" content="Paid media, websites, creative production and automation for growing businesses."><meta property="og:url" content="https://thescaleup360.com/"><meta property="og:image" content="https://thescaleup360.com/media/brand/social.jpg"><meta name="twitter:card" content="summary_large_image"><style>.mmenu .x{display:grid;place-items:center;padding:0;line-height:1;width:44px;height:44px;border-radius:50%;background:#e2eee6;color:#10271c}body.dark .mmenu .x{background:#293a31;color:white}.mbar{background:#f4faf6!important}.mbar .a2{background:#d6eee0;color:#074d32}body.dark .mbar{background:#15251c!important}body.dark .mbar .a2{background:#253e30}#services li:has(a)::before{content:none}#services{padding-bottom:32px}#creative{padding-top:32px}#faq details{padding:14px 0;border-bottom:1px solid var(--line)}#faq summary{cursor:pointer;font-weight:650}
+/* polish: plain lists, FAQ, form, notes */
+footer .wrap>div:first-child{display:flex;gap:20px;flex-wrap:wrap}
+#creative .card,#tools .card{background:none!important;border:0!important;border-top:1px solid var(--line)!important;box-shadow:none!important;border-radius:0!important;padding:18px 0 0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+#creative .ico,#tools .ico,#creative .card:before,#tools .card:before{display:none}
+#creative .grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px 40px;overflow:visible;margin:0;padding:0}
+#creative .grid .card{grid-column:auto!important;flex:none}#creative .cdots{display:none!important}
+.card li,.pbox li{position:relative;padding-left:1.2em}
+.card li:before,.pbox li:before{position:absolute;left:0}
+#faq .wrap>p{color:var(--muted);margin-bottom:12px}
+#faq details{padding:0;border-bottom:1px solid var(--line)}
+#faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font:600 18px "Space Grotesk",sans-serif;color:var(--text)}
+#faq summary::-webkit-details-marker{display:none}
+#faq summary:after{content:"+";color:var(--accent);font-size:24px;line-height:1;transition:transform .2s}
+#faq details[open] summary:after{transform:rotate(45deg)}
+#faq details p{padding:0 0 20px;color:var(--muted)}
+.cinfo .btn{margin-top:10px}
+.qb .ck input{appearance:none;-webkit-appearance:none;flex:none;width:18px;height:18px;margin:0;padding:0;border-radius:5px!important;border:1.5px solid rgba(10,40,25,.3)!important;background:#fff!important;box-shadow:none!important;display:grid;place-content:center}
+.qb .ck input:checked{background:#02C463!important;border-color:#02C463!important}
+.qb .ck input:checked:after{content:"";width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:translate(0,-1px) rotate(45deg)}
+body.dark .qb .ck input{background:transparent!important;border-color:rgba(255,255,255,.3)!important}
+.note,.kp small{font-size:14px;color:#46504B}
+body.dark .note,body.dark .kp small{color:#B4BEB8}
+.note a{color:inherit}
+</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="ukc"><rect width="15" height="7.5"/></clipPath></defs></svg>
-<div id="prog"></div><div id="glow"></div><div id="dotc"></div>
+<div id="prog"></div>
 <div class="bgfx"></div>
 
 <nav><div class="wrap">
@@ -533,7 +557,7 @@ body{overflow-x:clip}
 
 <header class="hero2" id="top"><div class="wrap h2grid">
   <div class="h2l">
-    <span class="tag">Scaling Every Angle</span>
+    
     <h1 style="font-size:clamp(40px,5.5vw,82px)">Reach more customers with <span class="grad">better ads.</span></h1>
     <p class="lead">Give those customers a faster website and follow up automatically. Our team builds the ads, the site and the workflows behind them.</p>
     <div class="cta">
@@ -582,8 +606,8 @@ body{overflow-x:clip}
     </div></div>
     <div class="case" onclick="if(!event.target.closest('a')) location.hash='astorion'" style="cursor:pointer"><div class="vis shot"><img loading="lazy" src="shots/astorion.jpg" alt="Astorion website home page"></div><div class="info">
       <h3>Astorion — Wholesale blank apparel</h3>
-      <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip">Meta Ads</span><span class="chip">Shopify</span><span class="chip">17.3× avg blended ROAS</span></div>
-      <p>A wholesale and retail Shopify store for blank tees, polos, hoodies and workwear, serving print shops and uniform suppliers across Australia. We ran its Meta ads from March 2025 to October 2026.</p>
+      <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip">Meta Ads</span><span class="chip">Shopify</span><span class="chip">17.3× avg blended ROAS, Oct 2025 – Oct 2026</span></div>
+      <p>A wholesale and retail Shopify store for blank tees, polos, hoodies and workwear, serving print shops and uniform suppliers across Australia. We ran its Meta ads from March 2025 to October 2026. Monthly ROAS tracking covers October 2025 to October 2026, from Shopify sales reports and Meta ad invoices.</p>
       <a class="more" href="#astorion">View project</a> <a class="btn btn-g" href="#contact" data-project="Astorion" data-service="Performance marketing">Get an ads quote</a>
     </div></div>
     <article class="case" id="glomelo-card"><div class="vis shot"><img loading="lazy" src="shots/glomelo.jpg" alt="Glomelo skincare product collection"></div><div class="info">
@@ -594,7 +618,7 @@ body{overflow-x:clip}
     </div></article>
     <div class="case" onclick="if(!event.target.closest('a')) location.hash='data-automation'" style="cursor:pointer"><div class="vis shot" style="display:grid;place-items:center;background:#103a32"><svg width="36%" fill="#6FDA44" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Upwork</title><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg></div><div class="info">
       <h3>Excel &amp; Google Sheets automation — Upwork clients</h3>
-      <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#fff"/><path d="M0 .6h30M0 2.9h30M0 5.2h30M0 7.5h30M0 9.8h30M0 12.1h30M0 14.4h30" stroke="#b31942" stroke-width="1.15"/><rect width="12" height="8" fill="#24447a"/><path d="M1 2h10M1 4h10M1 6h10" stroke="white" stroke-dasharray="1 1"/></svg>USA</span><span class="chip">Excel VBA</span><span class="chip">Google Sheets</span><span class="chip">5.0 ★ · 5 Upwork ratings</span></div>
+      <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#fff"/><path d="M0 .6h30M0 2.9h30M0 5.2h30M0 7.5h30M0 9.8h30M0 12.1h30M0 14.4h30" stroke="#b31942" stroke-width="1.15"/><rect width="12" height="8" fill="#24447a"/><path d="M1 2h10M1 4h10M1 6h10" stroke="white" stroke-dasharray="1 1"/></svg>USA</span><span class="chip">Excel VBA</span><span class="chip">Google Sheets</span><span class="chip">5.0 ★ from 5 Upwork ratings</span></div>
       <p>Spreadsheet automation, data clean-up and reporting for clients in Australia and the United States on Upwork.</p>
       <p style="margin-top:10px;font-style:italic;text-indent:-.42em">“The end result is great, so thank you!” — James C., Upwork client</p>
       <a class="more" href="#data-automation">View project</a> <a class="btn btn-g" href="#contact" data-project="J Wagner’s Google Sheets tracker" data-service="Automation">Get a tracker quote</a>
@@ -610,7 +634,7 @@ body{overflow-x:clip}
   <div class="grid">
     <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></div><h3><a href="/services/website-development">Website Development</a></h3><p>Fast, conversion-focused stores and sites.</p><ul><li>Shopify stores</li><li>WordPress & WooCommerce</li><li>Custom builds (Next.js)</li></ul></div>
     <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L2 10l8-8z"/></svg></div><h3><a href="/services/website-maintenance">Website Maintenance</a></h3><p>We keep your site fast, secure and error-free.</p><ul><li>Updates & bug fixes</li><li>Speed & SEO health checks</li><li>Product & content uploads</li></ul></div>
-        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg></div><h3><a href="/services/creative-studio">Creative Studio</a></h3><p>Ad creatives, reels, motion graphics and design made in-house.</p><ul><li>Video & static ad creatives</li><li>Reels, motion graphics & sound</li><li><a href="#creative" style="color:var(--accent)">See all creative services</a></li></ul></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div><h3><a href="/services/creative-studio">Creative Studio</a></h3><p>Ad creatives, reels, motion graphics and design made in-house.</p><ul><li>Video & static ad creatives</li><li>Reels, motion graphics & sound</li><li><a href="#creative" style="color:var(--accent)">See all creative services</a></li></ul></div>
     <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div><h3><a href="/services/automation">Automation Development</a></h3><p>Let AI handle the repetitive work.</p><ul><li>AI auto-reply for Messenger, Instagram & email</li><li>Excel & Google Sheets automation (VBA, macros)</li><li>Order & lead workflows</li><li>Custom integrations</li></ul></div>
     <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Start with an audit</h3><p>We review your ad accounts, tracking and website and list what's wasting budget and what to fix.</p><ul><li><a href="#contact" style="color:var(--accent)">Ask for one in your quote</a></li></ul></div>
   </div>
@@ -625,7 +649,7 @@ body{overflow-x:clip}
 <section id="tools"><div class="wrap">
   <h2 class="sh">The platforms your business already runs on</h2>
   <p class="sub">We work inside the ad platforms, store builders and creative tools you know, so there is nothing new for you to learn.</p>
-  <div class="tgrid"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Ads & analytics</h3><div class="tchips"><span class="tchip" data-tool="Meta Ads">Meta Ads</span><span class="tchip" data-tool="Google Ads">Google Ads</span><span class="tchip" data-tool="Google Analytics">Google Analytics</span><span class="tchip" data-tool="TikTok Ads">TikTok Ads</span></div></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></div><h3>Stores & websites</h3><div class="tchips"><span class="tchip" data-tool="Shopify">Shopify</span><span class="tchip" data-tool="WordPress">WordPress</span><span class="tchip" data-tool="Custom builds (Next.js)">Custom builds (Next.js)</span></div></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg></div><h3>Creative</h3><div class="tchips"><span class="tchip" data-tool="Adobe Photoshop">Adobe Photoshop</span><span class="tchip" data-tool="Adobe Illustrator">Adobe Illustrator</span><span class="tchip" data-tool="Adobe After Effects">Adobe After Effects</span></div></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div><h3>Social & automation</h3><div class="tchips"><span class="tchip" data-tool="Facebook">Facebook</span><span class="tchip" data-tool="Instagram">Instagram</span><span class="tchip" data-tool="Messenger">Messenger</span><span class="tchip" data-tool="AI auto-replies">AI auto-replies</span><span class="tchip" data-tool="Excel & Google Sheets">Excel & Google Sheets</span></div></div></div>
+  <div class="tgrid"><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Ads & analytics</h3><div class="tchips"><span class="tchip" data-tool="Meta Ads">Meta Ads</span><span class="tchip" data-tool="Google Ads">Google Ads</span><span class="tchip" data-tool="Google Analytics">Google Analytics</span><span class="tchip" data-tool="TikTok Ads">TikTok Ads</span></div></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></div><h3>Stores & websites</h3><div class="tchips"><span class="tchip" data-tool="Shopify">Shopify</span><span class="tchip" data-tool="WordPress">WordPress</span><span class="tchip" data-tool="Custom builds (Next.js)">Custom builds (Next.js)</span></div></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div><h3>Creative</h3><div class="tchips"><span class="tchip" data-tool="Adobe Photoshop">Adobe Photoshop</span><span class="tchip" data-tool="Adobe Illustrator">Adobe Illustrator</span><span class="tchip" data-tool="Adobe After Effects">Adobe After Effects</span></div></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div><h3>Social & automation</h3><div class="tchips"><span class="tchip" data-tool="Facebook">Facebook</span><span class="tchip" data-tool="Instagram">Instagram</span><span class="tchip" data-tool="Messenger">Messenger</span><span class="tchip" data-tool="AI auto-replies">AI auto-replies</span><span class="tchip" data-tool="Excel & Google Sheets">Excel & Google Sheets</span></div></div></div>
   <p class="note" style="margin-top:18px">Product names are trademarks of their respective owners. Listed to show the tools we use, not a partnership or endorsement.</p>
 </div></section>
 
@@ -633,10 +657,10 @@ body{overflow-x:clip}
   <div>
     <h2 class="sh">See how an AI auto-reply answers customers</h2>
     <p class="sub">Tap a question to see how an AI auto-reply could handle common customer messages across Messenger, Instagram and email, so your team can focus on selling.</p>
-    <p class="note">This is a demo with sample answers. Real automations are trained on your products, prices and policies.</p>
+    <p class="note">This is a demo with sample answers. A live automation is trained on your products, prices and policies.</p>
   </div>
   <div class="gbox chat" style="padding:0">
-    <div class="ch"><div class="av">S</div><div><b>Your Store</b><small>● Auto-reply · Demo</small></div></div>
+    <div class="ch"><div class="av">S</div><div><b>Your Store</b><small>Auto-reply demo</small></div></div>
     <div class="msgs" id="msgs"><div class="m b">Hi! 👋 How can we help you today?</div></div>
     <div class="qs" id="qs">
       <button>Where's my order?</button><button>Can I get a bulk quote?</button><button>Do you ship Australia-wide?</button><button>What sizes do you have?</button>
@@ -658,7 +682,7 @@ body{overflow-x:clip}
       <div class="big"><small>Estimated monthly revenue</small><b id="c1">–</b></div>
       <div><small>Estimated orders per month</small><b id="c2">–</b></div>
       <div><small>Estimated return after ad spend</small><b id="c3">–</b></div>
-      <p class="note">⚠️ These are estimates based on your inputs, not a guarantee. Want real numbers for your business? <a href="#contact" style="color:var(--accent);font-weight:600">Get a Quote</a></p>
+      <p class="note">⚠️ These are estimates based on your inputs, not a guarantee. Want a forecast for your business? <a href="#contact" style="color:var(--accent);font-weight:600">Get a Quote</a></p>
     </div>
   </div>
 </div></section>
@@ -677,12 +701,12 @@ body{overflow-x:clip}
 <section id="why" style="background:#060A08"><div class="wrap">
   <h2 class="sh">Scaling every angle of your business.</h2>
   <div class="dial-wrap">
-    <div class="dial" id="dial"><div class="ring"></div><div class="sweep"></div><div class="hub"><b>360°</b><small>tap an angle</small></div><button class="nd" style="--ang:0deg" data-i="0" aria-label="Ads"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg><span>Ads</span></button><button class="nd" style="--ang:72deg" data-i="1" aria-label="Creative"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg><span>Creative</span></button><button class="nd" style="--ang:144deg" data-i="2" aria-label="Website"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg><span>Website</span></button><button class="nd" style="--ang:216deg" data-i="3" aria-label="Content"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span>Content</span></button><button class="nd" style="--ang:288deg" data-i="4" aria-label="Automation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg><span>Automation</span></button></div>
-    <div class="gbox dinfo"><div class="eyebrow" id="dk"></div><h3 id="dt"></h3><p id="dp"></p><a class="more" id="dl" href="#services">Explore</a><div class="dprog"><i id="dbar"></i></div></div>
+    <div class="dial" id="dial"><div class="ring"></div><div class="hub"><b>360°</b><small>tap an angle</small></div><button class="nd" style="--ang:0deg" data-i="0" aria-label="Ads"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg><span>Ads</span></button><button class="nd" style="--ang:72deg" data-i="1" aria-label="Creative"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg><span>Creative</span></button><button class="nd" style="--ang:144deg" data-i="2" aria-label="Website"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg><span>Website</span></button><button class="nd" style="--ang:216deg" data-i="3" aria-label="Content"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span>Content</span></button><button class="nd" style="--ang:288deg" data-i="4" aria-label="Automation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg><span>Automation</span></button></div>
+    <div class="gbox dinfo"><h3 id="dt"></h3><p id="dp"></p><a class="more" id="dl" href="#services">Explore</a><div class="dprog"><i id="dbar"></i></div></div>
   </div>
   <div class="why" style="margin-top:40px">
     <div><h3>Sales-first marketing</h3><p>We judge every campaign by revenue and cost per sale, not clicks and likes.</p></div>
-    <div><h3>Proven on Meta ads</h3><p>17.3× average blended ROAS for Astorion across 13 months of tracked results.</p></div>
+    <div><h3>Proven on Meta ads</h3><p>17.3× average monthly blended ROAS for Astorion from October 2025 to October 2026 (13 months), measured as Shopify sales ÷ Meta ad spend.</p></div>
     <div><h3>AI auto-replies in use</h3><p>We built the auto-reply system that answers Charles Prints' customer messages on Messenger, Instagram and email.</p></div>
     <div><h3>Rated 5.0 on Upwork</h3><p>Our spreadsheet and data automation work holds a 5.0 rating from Upwork clients.</p></div>
   </div>
@@ -719,7 +743,7 @@ body{overflow-x:clip}
   <div class="contact">
     <div class="cinfo">
       <h2 class="sh">Get a Quote</h2>
-      <p>Choose a service and tell us what you want to achieve. We’ll reply by email to discuss the scope and a quote.</p><p><a href="mailto:info@thescaleup360.com?subject=Discovery%20call%20request">Request a discovery call by email</a></p>
+      <p>Choose a service and tell us what you want to achieve. We’ll reply by email to discuss the scope and a quote.</p><p><a class="btn btn-g" href="mailto:info@thescaleup360.com?subject=Discovery%20call%20request">Request a discovery call</a></p>
       <p style="margin-top:24px"><b style="color:var(--text)">Email:</b> <a href="mailto:info@thescaleup360.com" style="color:var(--accent)">info@thescaleup360.com</a></p>
       <div class="soc"><a href="https://www.facebook.com/thescaleup360" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/thescaleup360" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.threads.com/@thescaleup360" target="_blank" rel="noopener" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16.1 11.4c-.1-.05-.2-.1-.3-.14-.18-3.2-1.95-5.04-4.9-5.06h-.04c-1.77 0-3.24.75-4.15 2.12l1.62 1.11c.68-1.02 1.73-1.24 2.53-1.24h.03c1 .01 1.76.3 2.24.87.35.41.58 1 .7 1.73a12.6 12.6 0 0 0-2.85-.14c-2.86.16-4.7 1.84-4.58 4.16.06 1.18.65 2.19 1.66 2.85.85.56 1.95.83 3.09.77 1.51-.08 2.69-.66 3.52-1.71.63-.8 1.03-1.83 1.2-3.14.72.43 1.25 1 1.54 1.68.5 1.16.53 3.07-1.02 4.62-1.36 1.36-3 1.95-5.48 1.97-2.75-.02-4.83-.9-6.19-2.62C3.44 17.7 2.78 15.5 2.75 12.6c.03-2.9.69-5.1 1.97-6.73C6.08 4.15 8.16 3.27 10.91 3.25c2.77.02 4.89.9 6.3 2.63.69.84 1.21 1.9 1.56 3.14l1.9-.5c-.42-1.53-1.08-2.85-1.98-3.94C16.88 2.37 14.25 1.26 10.92 1.24h-.01C7.58 1.26 4.98 2.38 3.2 4.58 1.63 6.54.82 9.26.79 12.59v.02c.03 3.33.84 6.05 2.41 8.01 1.78 2.2 4.38 3.32 7.72 3.34h.01c2.97-.02 5.06-.8 6.79-2.52 2.26-2.26 2.19-5.1 1.44-6.84-.53-1.25-1.55-2.26-2.95-2.92zm-4.72 5.07c-1.26.07-2.57-.5-2.63-1.69-.05-.88.62-1.86 2.71-1.98.24-.02.47-.02.7-.02.76 0 1.47.08 2.12.22-.24 3.02-1.66 3.4-2.9 3.47z" stroke="none" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/the-scaleup-360/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a><a href="https://www.youtube.com/@thescaleup360" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z"/></svg></a></div>
       
@@ -738,7 +762,7 @@ body{overflow-x:clip}
         <label><input type="checkbox" value="Sound design">🎧 Sound design</label></div></div>
       <div class="fs" data-s="1"><label for="quote-brief"><b id="brief-label">What would you like to achieve?</b></label><textarea id="quote-brief" name="msg" rows="3"></textarea><div class="row"><label>Your name<input name="name" autocomplete="name" required></label><label>Email address<input name="email" type="email" autocomplete="email" required></label></div></div>
       <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none"><div class="err" id="ferr"></div>
-      <p><a href="/privacy-policy">How we handle your enquiry</a></p><div class="qnav"><button type="button" class="lnk" id="fb" style="visibility:hidden">← Back</button><button type="button" class="btn btn-p" id="fn" style="border:0;cursor:pointer">Next →</button></div>
+      <p class="note"><a href="/privacy-policy">How we handle your enquiry</a></p><div class="qnav"><button type="button" class="lnk" id="fb" style="visibility:hidden">← Back</button><button type="button" class="btn btn-p" id="fn" style="border:0;cursor:pointer">Next →</button></div>
       <div class="ok" id="ok"></div>
     </form>
   </div>
@@ -766,14 +790,14 @@ body{overflow-x:clip}
 <div class="csoc"><span>Follow Sailor Australia</span><div class="soc"><a href="https://www.facebook.com/sailoraustralia" target="_blank" rel="noopener" aria-label="Sailor Australia on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/sailoraustralia" target="_blank" rel="noopener" aria-label="Sailor Australia on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a></div></div>
 <div class="pcta"><a class="btn btn-g" href="/case-studies/sailor-australia">Case study page</a><a class="btn btn-p" href="https://sailoraustralia.com.au/" target="_blank" rel="noopener">Visit live site ↗</a><a class="btn btn-g" href="#contact" data-project="Sailor Australia" data-service="New website">Get a store quote</a></div>
 </div></div>
-<div class="pf" id="pf-glomelo"><div class="inner"><a class="close" href="#work" aria-label="Close">✕</a><div class="head"><div class="eyebrow">Client portfolio · Bangladesh</div><h2>Glomelo</h2><p>A Korean skincare retailer with a focus on product authenticity.</p></div><div class="browser"><img loading="lazy" style="width:100%" src="shots/glomelo.jpg" alt="Glomelo skincare collection"></div><div class="pcta"><a class="btn btn-g" href="/case-studies/glomelo">Case study page</a><a class="btn btn-p" href="https://glomelo.com/">Visit Glomelo ↗</a><a class="btn btn-g" href="#contact" data-project="Glomelo" data-service="">Discuss a similar project</a></div></div></div>
+<div class="pf" id="pf-glomelo"><div class="inner"><a class="close" href="#work" aria-label="Close">✕</a><div class="head"><div class="eyebrow">Client portfolio, Bangladesh</div><h2>Glomelo</h2><p>A Korean skincare retailer with a focus on product authenticity.</p></div><div class="browser"><img loading="lazy" style="width:100%" src="shots/glomelo.jpg" alt="Glomelo skincare collection"></div><div class="pcta"><a class="btn btn-g" href="/case-studies/glomelo">Case study page</a><a class="btn btn-p" href="https://glomelo.com/">Visit Glomelo ↗</a><a class="btn btn-g" href="#contact" data-project="Glomelo" data-service="">Discuss a similar project</a></div></div></div>
 <div class="pf" id="pf-astorion"><div class="inner">
 <a class="close" href="#work" aria-label="Close">✕</a>
 <div class="head"><div class="eyebrow">Case study</div><h2>Astorion</h2><p>A wholesale and retail supplier of blank tees, polos, hoodies, workwear and hats for print shops, uniform suppliers and promotional companies.</p>
 <div class="meta"><div><b>Wholesale blank apparel</b>Industry</div><div><b>Australia</b>Location</div><div><b>Shopify</b>Platform</div></div></div>
 <div class="browser"><div class="bar"><i></i><i></i><i></i><span>astorion.com.au</span></div><div class="screen shot"><img loading="lazy" src="shots/astorion.jpg" alt="Astorion website home page"></div></div>
 <div class="pbox roas" style="margin-bottom:20px"><h3>Results: Meta ads, October 2025 – October 2026</h3>
-<div class="rstats"><div><b>17.3×</b>Average monthly blended ROAS</div><div><b>26.2×</b>Best month (August 2026)</div><div><b>13 months</b>Tracked, every month above 7×</div></div>
+<div class="rstats"><div><b>17.3×</b>Average monthly blended ROAS</div><div><b>26.2×</b>Best month (August 2026)</div><div><b>13 months</b>Oct 2025 – Oct 2026, every month above 7×</div></div>
 <div class="rchart" role="img" aria-label="Bar chart of monthly blended ROAS from October 2025 to October 2026, ranging from 7.6 to 26.2 with an average of 17.3">
 <div class="rgrid"><span style="bottom:33.3%">10×</span><span style="bottom:66.7%">20×</span><span style="bottom:100%">30×</span></div>
 <div class="ravg" style="bottom:57.5%"><span>Average 17.3×</span></div>
@@ -789,20 +813,20 @@ body{overflow-x:clip}
 <div class="pf" id="pf-data-automation"><div class="inner">
 <a class="close" href="#work" aria-label="Close">✕</a>
 <div class="head"><div class="eyebrow">Case study</div><h2>Excel &amp; Google Sheets automation</h2><p>Spreadsheet automation, data clean-up and reporting delivered to clients through Upwork, using Excel VBA, macros, Google Sheets formulas and Python.</p>
-<div class="meta"><div><b>Australia · United States</b>Client locations</div><div><b>5.0 out of 5</b>Average across 5 ratings</div><div><b>Excel · Google Sheets · VBA · Python</b>Tools</div><div><b>2024 – 2025</b>Projects</div></div></div>
-<div class="pbox" style="margin-bottom:20px"><h3>Upwork client feedback</h3><p>Six completed jobs. Five received a 5.0 rating. The Google Sheet to Detailed Excel Conversion job closed without feedback.</p><p style="margin-top:16px"><strong>Excel Guru to auto sort data to summarized table · 5.0/5</strong><br>September 2024 · “Sadman was always quick to reply and eager to solve issues.”</p><p style="margin-top:16px"><strong>Need a Excel Formula Expert · 5.0/5</strong><br>April 2024 · “Rashik was very communicative to understand the scope and the solution was accurate and delivered very quickly.”</p><p style="margin-top:16px">Three other jobs received 5.0/5 ratings: “new ideas”, “Fix” and “data fix”.</p></div>
+<div class="meta"><div><b>Australia and United States</b>Client locations</div><div><b>5.0 out of 5</b>Average across 5 ratings</div><div><b>Excel, Google Sheets, VBA and Python</b>Tools</div><div><b>2024 – 2025</b>Projects</div></div></div>
+<div class="pbox" style="margin-bottom:20px"><h3>Upwork client feedback</h3><p>Six completed jobs. Five received a 5.0 rating. The Google Sheet to Detailed Excel Conversion job closed without feedback.</p><p style="margin-top:16px"><strong>Excel Guru to auto sort data to summarized table (5.0/5)</strong><br>September 2024: “Sadman was always quick to reply and eager to solve issues.”</p><p style="margin-top:16px"><strong>Need a Excel Formula Expert (5.0/5)</strong><br>April 2024: “Rashik was very communicative to understand the scope and the solution was accurate and delivered very quickly.”</p><p style="margin-top:16px">Three other jobs received 5.0/5 ratings: “new ideas”, “Fix” and “data fix”.</p></div>
 <div class="pgrid"><div class="pbox"><h3>Client projects</h3><ul><li>Auto-sorting raw sales data into a summarised report table (Excel VBA), Sep 2024</li><li>Google Sheet to detailed Excel conversion, Jul – Sep 2025</li><li>Data fixes and follow-up improvements for repeat clients, 2024</li></ul></div><div class="pbox"><h3>Portfolio projects</h3><ul><li>Automating data extraction in Excel with VBA &amp; macros</li><li>Python script for renaming files in bulk</li><li>Automated Google Sheets dashboard with formulas and functions</li></ul></div></div>
-<div class="pbox" style="margin-bottom:20px"><h3>Monthly volunteer hour tracker</h3><p>J Wagner · United States · Google Sheets</p><p>In the Google Sheet built for J Wagner, a coordinator can maintain one roster, assign each volunteer a unit and pay grade, and record hours across eight activity categories. Monthly reports show individual contributions from March through October and summarize hours by agency, department and rank.</p><a class="btn btn-g" href="https://docs.google.com/spreadsheets/d/1NuhPafF_qptH6vs864Pgq4ztwRR-DZLI7pwtPW1Cdyc/edit?usp=sharing" target="_blank" rel="noopener">Open in Google Sheets ↗</a> <a class="btn btn-g" href="#contact" data-project="J Wagner’s Google Sheets tracker" data-service="Automation">Get a tracker quote</a></div>
+<div class="pbox" style="margin-bottom:20px"><h3>Monthly volunteer hour tracker</h3><p>J Wagner, United States, built in Google Sheets</p><p>In the Google Sheet built for J Wagner, a coordinator can maintain one roster, assign each volunteer a unit and pay grade, and record hours across eight activity categories. Monthly reports show individual contributions from March through October and summarize hours by agency, department and rank.</p><a class="btn btn-g" href="https://docs.google.com/spreadsheets/d/1NuhPafF_qptH6vs864Pgq4ztwRR-DZLI7pwtPW1Cdyc/edit?usp=sharing" target="_blank" rel="noopener">Open in Google Sheets ↗</a> <a class="btn btn-g" href="#contact" data-project="J Wagner’s Google Sheets tracker" data-service="Automation">Get a tracker quote</a></div>
 <div class="pbox gal" data-client="data-automation"><h3>Our work</h3><div class="tabs"><button data-t="reels" class="on">Reels</button><button data-t="videos">Videos</button><button data-t="statics">Screenshots</button></div><div class="mgrid reels"></div></div>
-<p class="pbox" style="text-indent:-.42em">“the solution was accurate and delivered very quickly.” — Upwork review excerpt, <em>Need a Excel Formula Expert</em>, April 2024 · 5.0/5</p>
+<p class="pbox" style="text-indent:-.42em">“the solution was accurate and delivered very quickly.” — Upwork review excerpt, <em>Need a Excel Formula Expert</em>, April 2024, rated 5.0/5</p>
 <div class="pcta"><a class="btn btn-g" href="/case-studies/data-automation">Case study page</a><a class="btn btn-p" href="https://www.upwork.com/freelancers/~0168f5a7095bd1db68" target="_blank" rel="noopener">View Upwork profile ↗</a><a class="btn btn-g" href="#contact" data-project="J Wagner’s Google Sheets tracker" data-service="Automation">Get a tracker quote</a></div>
 </div></div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Media viewer"><button type="button" class="x" onclick="closeLb()" aria-label="Close">✕</button><div class="box" id="lbBox"></div><div class="lbnav" id="lbNav"><button type="button" id="lbPrev" aria-label="Previous">‹</button><span id="lbCount"></span><button type="button" id="lbNext" aria-label="Next">›</button></div><a class="lbyt" id="lbYt" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
-<footer><div class="wrap"><div><a href="/about">About</a> · <a href="/privacy-policy">Privacy policy</a> · <a href="/terms">Website terms</a></div>
+<footer><div class="wrap"><div><a href="/about">About</a><a href="/privacy-policy">Privacy policy</a><a href="/terms">Website terms</a></div>
   <span>© 2026 The ScaleUp 360. Scaling Every Angle.</span>
   <div class="soc"><a href="https://www.facebook.com/thescaleup360" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/thescaleup360" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.threads.com/@thescaleup360" target="_blank" rel="noopener" aria-label="Threads" title="Threads"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16.1 11.4c-.1-.05-.2-.1-.3-.14-.18-3.2-1.95-5.04-4.9-5.06h-.04c-1.77 0-3.24.75-4.15 2.12l1.62 1.11c.68-1.02 1.73-1.24 2.53-1.24h.03c1 .01 1.76.3 2.24.87.35.41.58 1 .7 1.73a12.6 12.6 0 0 0-2.85-.14c-2.86.16-4.7 1.84-4.58 4.16.06 1.18.65 2.19 1.66 2.85.85.56 1.95.83 3.09.77 1.51-.08 2.69-.66 3.52-1.71.63-.8 1.03-1.83 1.2-3.14.72.43 1.25 1 1.54 1.68.5 1.16.53 3.07-1.02 4.62-1.36 1.36-3 1.95-5.48 1.97-2.75-.02-4.83-.9-6.19-2.62C3.44 17.7 2.78 15.5 2.75 12.6c.03-2.9.69-5.1 1.97-6.73C6.08 4.15 8.16 3.27 10.91 3.25c2.77.02 4.89.9 6.3 2.63.69.84 1.21 1.9 1.56 3.14l1.9-.5c-.42-1.53-1.08-2.85-1.98-3.94C16.88 2.37 14.25 1.26 10.92 1.24h-.01C7.58 1.26 4.98 2.38 3.2 4.58 1.63 6.54.82 9.26.79 12.59v.02c.03 3.33.84 6.05 2.41 8.01 1.78 2.2 4.38 3.32 7.72 3.34h.01c2.97-.02 5.06-.8 6.79-2.52 2.26-2.26 2.19-5.1 1.44-6.84-.53-1.25-1.55-2.26-2.95-2.92zm-4.72 5.07c-1.26.07-2.57-.5-2.63-1.69-.05-.88.62-1.86 2.71-1.98.24-.02.47-.02.7-.02.76 0 1.47.08 2.12.22-.24 3.02-1.66 3.4-2.9 3.47z" stroke="none" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/the-scaleup-360/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4"/></svg></a><a href="https://www.youtube.com/@thescaleup360" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z"/></svg></a></div>
-  <span>Performance Marketing · Websites · Content · Automation</span>
+  <span>Performance marketing, websites, content and automation</span>
 </div></footer>
 
 <script>
@@ -892,17 +916,12 @@ document.querySelectorAll('.gal').forEach(function(g){
     window.setServices&&window.setServices(picked);
   }});
   if(!fine)return;
-  /* cursor glow + dot */
-  var g=document.getElementById('glow'),d=document.getElementById('dotc'),mx=innerWidth/2,my=innerHeight/2,gx=mx,gy=my;
-  addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;g.style.opacity=1;d.style.opacity=1;d.style.transform='translate('+mx+'px,'+my+'px)';});
-  (function loop(){gx+=(mx-gx)*.08;gy+=(my-gy)*.08;g.style.transform='translate('+gx+'px,'+gy+'px)';requestAnimationFrame(loop);})();
-  document.querySelectorAll('a,button,.case,.mi').forEach(function(el){el.addEventListener('mouseenter',function(){d.classList.add('big')});el.addEventListener('mouseleave',function(){d.classList.remove('big')});});
   /* 3D tilt + glare */
   document.querySelectorAll('.card,.case,.why > div,.step').forEach(function(c){
-    if(c.closest('.pf'))return;c.classList.add('tilt');var gl=document.createElement('span');gl.className='glare';c.appendChild(gl);
+    if(c.closest('.pf,#creative,#tools'))return;c.classList.add('tilt');
     var max=c.classList.contains('case')?4:8;
     c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-      c.style.transform='perspective(900px) rotateX('+((.5-y)*max)+'deg) rotateY('+((x-.5)*max)+'deg) translateY(-4px)';c.style.setProperty('--gx',x*100+'%');c.style.setProperty('--gy',y*100+'%');});
+      c.style.transform='perspective(900px) rotateX('+((.5-y)*max)+'deg) rotateY('+((x-.5)*max)+'deg) translateY(-4px)';});
     c.addEventListener('mouseleave',function(){c.style.transform='';});
   });
   /* magnetic buttons */
@@ -1035,10 +1054,10 @@ var D=[['Performance Marketing','Meta, Google and TikTok campaigns put your offe
 ['Website','A fast, clear website turns the traffic your ads bring in into orders and enquiries.','#services','See website services'],
 ['Social Content','Regular posts and reels keep your brand familiar between campaigns.','#creative','See content services'],
 ['Automation','AI auto-replies answer common customer questions on Messenger, Instagram and email.','#demo','Try the automation demo']];
-var dial=document.getElementById('dial'),nds=dial.querySelectorAll('.nd'),sw=dial.querySelector('.sweep'),bar=document.getElementById('dbar'),cur=-1,rot=0,timer,auto=true;
-function go(i){var t=i*72,diff=((t-rot%360)+540)%360-180;if(cur<0)diff=t;rot+=diff;cur=i;sw.style.setProperty('--rot',rot+'deg');
+var dial=document.getElementById('dial'),nds=dial.querySelectorAll('.nd'),bar=document.getElementById('dbar'),cur=-1,rot=0,timer,auto=true;
+function go(i){var t=i*72,diff=((t-rot%360)+540)%360-180;if(cur<0)diff=t;rot+=diff;cur=i;
   nds.forEach(function(n,k){n.classList.toggle('on',k===i)});
-  document.getElementById('dk').textContent='Angle '+(i+1)+' of 5';document.getElementById('dt').textContent=D[i][0];document.getElementById('dp').textContent=D[i][1];
+  document.getElementById('dt').textContent=D[i][0];document.getElementById('dp').textContent=D[i][1];
   var l=document.getElementById('dl');l.href=D[i][2];l.textContent=D[i][3];
   bar.classList.remove('run');void bar.offsetWidth;if(auto)bar.classList.add('run');}
 function tick(){clearInterval(timer);if(auto)timer=setInterval(function(){go((cur+1)%5)},4000);}
