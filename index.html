@@ -539,7 +539,17 @@ footer .wrap>div:first-child{display:flex;gap:20px;flex-wrap:wrap}
 body.dark .qb .ck input{background:transparent!important;border-color:rgba(255,255,255,.3)!important}
 .note,.kp small{font-size:14px;color:#46504B}
 body.dark .note,body.dark .kp small{color:#B4BEB8}
-.note a{color:inherit}
+.note a,#faq .wrap>p a{color:#027A3E;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+body.dark .note a,body.dark #faq .wrap>p a{color:#2BE086}
+.btn-p,.btn-p:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 1px 3px rgba(10,40,25,.18)!important}
+#services .grid .card{background:none!important;border:0!important;border-top:1px solid var(--line)!important;box-shadow:none!important;border-radius:0!important;padding:18px 0 0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+#services .grid .ico,#services .grid .card:before{display:none}
+#services .grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px 40px;overflow:visible;margin:0;padding:0}
+#services .grid .card{flex:none}#services .cdots{display:none!important}
+.toast small,.live,.chat .ch small,.rb .tip,.mi .cap{font-size:13px}
+.hub small{font-size:12px}
+@media(max-width:600px){#services .core ul{columns:1!important}}
+.card li{break-inside:avoid}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="ukc"><rect width="15" height="7.5"/></clipPath></defs></svg>
@@ -634,9 +644,9 @@ body.dark .note,body.dark .kp small{color:#B4BEB8}
   <div class="grid">
     <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/></svg></div><h3><a href="/services/website-development">Website Development</a></h3><p>Fast, conversion-focused stores and sites.</p><ul><li>Shopify stores</li><li>WordPress & WooCommerce</li><li>Custom builds (Next.js)</li></ul></div>
     <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L2 10l8-8z"/></svg></div><h3><a href="/services/website-maintenance">Website Maintenance</a></h3><p>We keep your site fast, secure and error-free.</p><ul><li>Updates & bug fixes</li><li>Speed & SEO health checks</li><li>Product & content uploads</li></ul></div>
-        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div><h3><a href="/services/creative-studio">Creative Studio</a></h3><p>Ad creatives, reels, motion graphics and design made in-house.</p><ul><li>Video & static ad creatives</li><li>Reels, motion graphics & sound</li><li><a href="#creative" style="color:var(--accent)">See all creative services</a></li></ul></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div><h3><a href="/services/creative-studio">Creative Studio</a></h3><p>Ad creatives, reels, motion graphics and design made in-house.</p><ul><li>Video & static ad creatives</li><li>Reels, motion graphics & sound</li></ul><a class="more" href="#creative">See all creative services</a></div>
     <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg></div><h3><a href="/services/automation">Automation Development</a></h3><p>Let AI handle the repetitive work.</p><ul><li>AI auto-reply for Messenger, Instagram & email</li><li>Excel & Google Sheets automation (VBA, macros)</li><li>Order & lead workflows</li><li>Custom integrations</li></ul></div>
-    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Start with an audit</h3><p>We review your ad accounts, tracking and website and list what's wasting budget and what to fix.</p><ul><li><a href="#contact" style="color:var(--accent)">Ask for one in your quote</a></li></ul></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Start with an audit</h3><p>We review your ad accounts, tracking and website and list what's wasting budget and what to fix.</p><a class="more" href="#contact">Ask for one in your quote</a></div>
   </div>
 </div></section>
 
@@ -918,7 +928,7 @@ document.querySelectorAll('.gal').forEach(function(g){
   if(!fine)return;
   /* 3D tilt + glare */
   document.querySelectorAll('.card,.case,.why > div,.step').forEach(function(c){
-    if(c.closest('.pf,#creative,#tools'))return;c.classList.add('tilt');
+    if(c.closest('.pf,#creative,#tools,#services .grid'))return;c.classList.add('tilt');
     var max=c.classList.contains('case')?4:8;
     c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
       c.style.transform='perspective(900px) rotateX('+((.5-y)*max)+'deg) rotateY('+((x-.5)*max)+'deg) translateY(-4px)';});
