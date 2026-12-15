@@ -737,7 +737,7 @@ body.dark .cw-st{background:#111a15}
 body.dark .vx-frame{border-color:rgba(255,255,255,.14);box-shadow:0 20px 60px rgba(0,0,0,.45)}
 body.dark .vx-tg{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16)}
 body.dark .vx-tg[aria-pressed="true"]{background:rgba(2,196,99,.2);border-color:#02C463}
-.vxd{position:fixed;border:0;padding:0;border-radius:26px;width:min(540px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;background:#fff;color:#0A0F0C;box-shadow:0 30px 90px rgba(0,0,0,.3)}
+.vxd{position:fixed;inset:0;margin:auto;border:0;padding:0;border-radius:26px;width:min(540px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;background:#fff;color:#0A0F0C;box-shadow:0 30px 90px rgba(0,0,0,.3)}
 .vxd::backdrop{background:rgba(5,10,8,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .vxd form{display:grid;gap:14px;padding:32px}
 .vxd h3{font-size:26px;margin:0;padding-right:44px}
@@ -747,13 +747,14 @@ body.dark .vx-tg[aria-pressed="true"]{background:rgba(2,196,99,.2);border-color:
 .vxd .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .vxd .x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#e2eee6;color:#10271c;font-size:18px;line-height:1;cursor:pointer}
 .vxd .btn{border:0;cursor:pointer;font-family:inherit;justify-self:start}
-.vxd .err{margin:0}
+.vxd .err{margin:0;color:#D93025}
 .vxd .vx-done{display:none;padding:8px 0 4px}
 .vxd .vx-done b{display:block;font-family:"Space Grotesk",sans-serif;font-size:22px;margin-bottom:6px;color:#027A3E}
 .vxd.sent .vx-fields{display:none}.vxd.sent .vx-done{display:block}
 .vx-fields{display:grid;gap:14px}
 body.dark .vxd{background:#0B110E;color:#F2F5F3}
 body.dark .vxd p,body.dark .vxd label small{color:#9BA6A0}
+body.dark .vxd .err{color:#FF8A80}
 body.dark .vxd .x{background:#293a31;color:#fff}
 body.dark .vxd .vx-done b{color:#2BE086}
 @media(max-width:900px){.vx{grid-template-columns:1fr;gap:36px}.vx-demo{margin:0 auto}}
@@ -845,7 +846,7 @@ body.dark .vxd .vx-done b{color:#2BE086}
     <div class="vx-fields">
       <h3 id="vxd-h">Get a free vectorization</h3>
       <p>New customers get their first simple touch-up free. Tell us about your file and we'll reply by email.</p>
-      <div class="row"><label>Your name<input name="name" autocomplete="name" required></label><label>Email address<input name="email" type="email" autocomplete="email" required></label></div>
+      <div class="row"><label>Your name<input name="name" autocomplete="name" required autofocus></label><label>Email address<input name="email" type="email" autocomplete="email" required></label></div>
       <label>Link to your logo file <small>A Google Drive, Dropbox or other share link. No link? Send this, then email the file to info@thescaleup360.com.</small><input name="link" type="url" inputmode="url" placeholder="https://"></label>
       <label>What does it need?<select name="need"><option>Not sure yet</option><option>Simple touch-up</option><option>Full recreate</option></select></label>
       <label>Anything else? <small>Where it will be printed, colours, sizes.</small><textarea name="notes" rows="3"></textarea></label>
