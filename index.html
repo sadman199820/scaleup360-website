@@ -606,7 +606,38 @@ body.dark .bc-up .bup{color:#6FDA44}
 #work.wanim .bc.in{opacity:1;translate:0 0}
 #work.wanim .bc-ast:not(.in) .bbars i{transform:scaleY(0)}
 @media(min-width:700px){.bc{grid-column:span 6}.bc-cp,.bc-up{grid-column:span 12}}
-@media(min-width:1000px){.bc-cp,.bc-cm,.bc-gl{grid-column:span 7}.bc-ast,.bc-sa,.bc-up{grid-column:span 5}}
+@media(min-width:1000px){.bc-cp,.bc-up{grid-column:span 12}.bc-sa,.bc-cm{grid-column:span 7}.bc-ast,.bc-gl{grid-column:span 5}
+.bc-up .binfo{display:grid;grid-template-columns:5fr 7fr;column-gap:48px;align-content:start}.bc-up .bup,.bc-up .bquote{grid-column:1}.bc-up .bup{grid-row:1}.bc-up .bquote{grid-row:2/span 5}.bc-up .binfo>:not(.bup):not(.bquote){grid-column:2}}
+.bc-cp::before{content:"";position:absolute;inset:0 0 auto;height:5px;z-index:1;background:linear-gradient(90deg,#00A3E0 0 25%,#E6007E 25% 50%,#F5B800 50% 75%,#1B1F1D 75%)}
+body.dark .bc-cp::before{background:linear-gradient(90deg,#00A3E0 0 25%,#E6007E 25% 50%,#F5B800 50% 75%,#02C463 75%)}
+.bc-cp .bframe{margin-top:17px}
+.cp-top{display:flex;flex-direction:column}
+.bc-cp .chip.cp-full{background:#0A0F0C!important;border-color:#0A0F0C!important;color:#fff!important;font-weight:600}
+body.dark .bc-cp .chip.cp-full{background:#02C463!important;border-color:#02C463!important;color:#04140B!important}
+.cp-flow{padding:4px 28px 0}
+.cp-lbl{font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.cp-steps{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.cp-steps li{position:relative;display:grid;grid-template-columns:42px 1fr;column-gap:14px;align-content:start}
+.cp-steps li:nth-child(1){--c:#00A3E0}.cp-steps li:nth-child(2){--c:#E6007E}.cp-steps li:nth-child(3){--c:#F5B800;--ci:#1B1F1D}.cp-steps li:nth-child(4){--c:#1B1F1D}.cp-steps li:nth-child(5){--c:#02C463;--ci:#04140B}
+body.dark .cp-steps li:nth-child(4){--c:#F2F5F3;--ci:#0A0F0C}
+.cp-ic{grid-row:span 2;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--c);color:var(--ci,#fff);position:relative;z-index:0;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.cp-steps b{font-size:15.5px;line-height:1.3;color:var(--text);padding-top:1px}
+.cp-steps li>span:last-child{font-size:14px;line-height:1.45;color:var(--muted)}
+.cp-steps li:not(:last-child)::after{content:"";position:absolute;left:20.5px;top:48px;bottom:-14px;width:1px;background:rgba(10,40,25,.16)}
+body.dark .cp-steps li:not(:last-child)::after{background:rgba(255,255,255,.16)}
+.bc-cp:hover .cp-ic{transform:translateY(-3px)}
+.cp-also{list-style:none;margin:24px 28px 0;padding:0;display:grid;gap:10px}
+.cp-also li{padding:14px 16px;border-radius:16px;background:#F4F7F5;border:1px solid rgba(10,40,25,.06)}
+body.dark .cp-also li{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.08)}
+.cp-also b{display:block;font-size:14.5px;color:var(--text)}
+.cp-also span{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.bc-cp .cp-act{padding:22px 28px 28px}
+@media(min-width:520px){.cp-also{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.bc-cp .cp-top{display:grid;grid-template-columns:7fr 5fr;align-items:center}.bc-cp .bframe{margin:17px 0 0 12px}.bc-cp .cp-intro{padding:28px 36px 24px}
+.cp-flow{padding:20px 28px 0}.cp-steps{grid-template-columns:repeat(5,1fr);gap:22px}.cp-steps li{grid-template-columns:1fr}.cp-ic{grid-row:auto;margin-bottom:14px}
+.cp-steps li:not(:last-child)::after{left:54px;right:-10px;top:21px;bottom:auto;width:auto;height:1px}.cp-also{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:520px){.cp-flow{padding:4px 20px 0}.cp-also{margin:22px 20px 0}.bc-cp .cp-act{padding:20px 20px 22px}}
+@media(prefers-reduced-motion:reduce){.bc-cp:hover .cp-ic{transform:none}}
 @media(max-width:520px){.bento{gap:16px}.binfo{padding:20px 20px 22px}.bstat{padding:24px 20px 0}.bc{border-radius:24px}}
 @media(prefers-reduced-motion:reduce){.bc:hover{transform:none}.bc:hover .bimg img{transform:none}.bbars i{transition:none}}
 </style></head>
@@ -662,13 +693,17 @@ body.dark .bc-up .bup{color:#6FDA44}
   <p class="sub">A selection of client projects across printing, apparel, fashion accessories, skincare and data automation.</p>
   <div class="bento">
     <article class="bc bc-cp">
+      <div class="cp-top">
       <div class="bframe"><div class="bbar" aria-hidden="true"><i></i><i></i><i></i><span>charlesprints.com.au</span></div><div class="bimg"><img loading="lazy" decoding="async" src="shots/charles-prints.webp" width="1366" height="820" alt="Charles Prints website home page"></div></div>
-      <div class="binfo">
-        <h3>Charles Prints</h3><p class="bkind">Custom garment printing</p>
-        <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip">Custom website</span><span class="chip">AI automation</span><span class="chip">Maintenance</span></div>
-        <p>A custom-built website for a DTF printing and embroidery business, plus an AI auto-reply system that answers customer messages across Messenger, Instagram and email.</p>
-        <div class="bact"><a class="more" href="#charles-prints">View project<span class="sr"> for Charles Prints</span></a><a class="btn btn-g" href="#contact" data-project="Charles Prints" data-service="New website">Get a website quote</a></div>
+      <div class="binfo cp-intro">
+        <h3>Charles Prints</h3><p class="bkind">DTF printing and embroidery</p>
+        <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip cp-full">Full 360 service</span></div>
+        <p>We handle Charles Prints&#8217; customer orders from the first message to the booked shipment. We also order their garment supplies, give them IT support, and built and maintain their first website.</p>
       </div>
+      </div>
+      <div class="cp-flow"><p class="cp-lbl">How an order moves through us</p><ol class="cp-steps"><li><span class="cp-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><b>Order in</b><span>From Facebook, Instagram and email</span></li><li><span class="cp-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3 4 5 2 9l3 2 1-1v11h12V10l1 1 3-2-2-4-4-2a4 4 0 0 1-8 0z"/><path d="m9.5 14 2 2 3.5-4"/></svg></span><b>Mockup and gang sheet</b><span>Sent to the customer to approve</span></li><li><span class="cp-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="m2 2 7.6 7.6"/><circle cx="11" cy="11" r="2"/></svg></span><b>Vectorising</b><span>Logos and stickers under 300 DPI redrawn sharp</span></li><li><span class="cp-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span><b>Ready to print</b><span>Placed on the gang sheet, or made into a patch for embroidery</span></li><li><span class="cp-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span><b>Shipped</b><span>Booked with Australia Post and Transdirect</span></li></ol></div>
+      <ul class="cp-also"><li><b>Garment supplies</b><span>Ordered from AS Colour, Gildan, JB&#8217;s Wear and Ramo</span></li><li><b>IT support</b><span>Tech help for the Charles Prints team</span></li><li><b>Website</b><span>Their first website, built and maintained by us</span></li><li><b>AI auto-replies</b><span>Customer messages answered on Messenger, Instagram and email</span></li></ul>
+      <div class="bact cp-act"><a class="more" href="#charles-prints">View project<span class="sr"> for Charles Prints</span></a><a class="btn btn-g" href="#contact" data-project="Charles Prints" data-service="">Discuss a similar project</a></div>
     </article>
     <article class="bc bc-ast">
       <div class="bstat">
@@ -868,14 +903,14 @@ body.dark .bc-up .bup{color:#6FDA44}
 
 <div class="pf" id="pf-charles-prints"><div class="inner">
 <a class="close" href="#work" aria-label="Close">✕</a>
-<div class="head"><div class="eyebrow">Case study</div><h2>Charles Prints</h2><p>An Australian garment printing business offering DTF printing, embroidery, custom tees, workwear and bulk orders with no minimum order.</p>
+<div class="head"><div class="eyebrow">Case study</div><h2>Charles Prints</h2><p>An Australian garment printing business offering DTF printing, embroidery, custom tees, workwear and bulk orders with no minimum order. Charles Prints takes our full 360 service, from customer orders and artwork to shipping, supplies, IT support and its website.</p>
 <div class="meta"><div><b>Custom garment printing</b>Industry</div><div><b>Australia</b>Location</div><div><b>Custom build (Next.js)</b>Platform</div></div></div>
 <div class="browser"><div class="bar"><i></i><i></i><i></i><span>charlesprints.com.au</span></div><div class="screen shot"><img loading="lazy" src="shots/charles-prints.webp" width="1366" height="820" alt="Charles Prints website home page"></div></div>
-<div class="pgrid"><div class="pbox"><h3>The challenge</h3><p>Charles Prints needed a fast, modern website that could show its full range of print services, take design requests, and keep up with a high volume of customer questions across several channels.</p></div><div class="pbox"><h3>Services</h3><ul><li>Website Development</li><li>Automation Development</li><li>Website Maintenance</li></ul></div></div>
-<div class="pbox"><h3>What we did</h3><ul><li>Custom Next.js website with product categories (Mens, Womens, Kids, Headwear, Bags, Promotional)</li><li>Design request flow for customer artwork and in-house designs</li><li>AI auto-reply system answering Messenger, Instagram and email enquiries</li><li>Ongoing website maintenance and updates</li></ul></div>
+<div class="pgrid"><div class="pbox"><h3>The challenge</h3><p>Charles Prints needed a fast, modern website that could show its full range of print services, take design requests, and keep up with a high volume of customer questions across several channels.</p></div><div class="pbox"><h3>Services</h3><ul><li>Customer order handling</li><li>Mockups and gang sheets</li><li>Artwork vectorising</li><li>Embroidery patches</li><li>Shipping bookings</li><li>Garment supply orders</li><li>IT support</li><li>Website Development</li><li>Website Maintenance</li><li>Automation Development</li></ul></div></div>
+<div class="pbox"><h3>How we handle an order</h3><ol><li>We take customer orders that come in on Facebook, Instagram and email.</li><li>We send the customer a mockup and gang sheet to approve.</li><li>If a logo or sticker is under 300 DPI, we vectorise it so it prints sharp.</li><li>We place the artwork on the gang sheet for printing, or make it into a patch for embroidery.</li><li>We book shipping with Australia Post and Transdirect.</li></ol></div><div class="pbox"><h3>Behind the scenes</h3><ul><li>Garment supply orders from AS Colour, Gildan, JB&#8217;s Wear and Ramo</li><li>IT support for the Charles Prints team</li></ul></div><div class="pbox"><h3>What we did</h3><ul><li>Custom Next.js website with product categories (Mens, Womens, Kids, Headwear, Bags, Promotional)</li><li>Design request flow for customer artwork and in-house designs</li><li>AI auto-reply system answering Messenger, Instagram and email enquiries</li><li>Their first website, with ongoing maintenance and updates</li></ul></div>
 <div class="pbox gal" data-client="charles-prints"><h3>Our work</h3><div class="tabs"><button data-t="reels" class="on">Reels</button><button data-t="videos">Videos</button><button data-t="statics">Static posts</button></div><div class="mgrid reels"></div></div>
 <div class="csoc"><span>Follow Charles Prints</span><div class="soc"><a href="https://www.facebook.com/charlesprints25" target="_blank" rel="noopener" aria-label="Charles Prints on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/charlesprints25" target="_blank" rel="noopener" aria-label="Charles Prints on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@charles.prints5" target="_blank" rel="noopener" aria-label="Charles Prints on TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3c.4 2.3 1.9 3.9 4 4.2v3.1c-1.5.1-2.9-.3-4.1-1.1v5.9a5.9 5.9 0 1 1-5.1-5.8v3.2a2.7 2.7 0 1 0 1.9 2.6V3z" stroke="none" fill="currentColor"/></svg></a></div></div>
-<div class="pcta"><a class="btn btn-g" href="/case-studies/charles-prints">Case study page</a><a class="btn btn-p" href="https://www.charlesprints.com.au/" target="_blank" rel="noopener">Visit live site ↗</a><a class="btn btn-g" href="#contact" data-project="Charles Prints" data-service="New website">Get a website quote</a></div>
+<div class="pcta"><a class="btn btn-g" href="/case-studies/charles-prints">Case study page</a><a class="btn btn-p" href="https://www.charlesprints.com.au/" target="_blank" rel="noopener">Visit live site ↗</a><a class="btn btn-g" href="#contact" data-project="Charles Prints" data-service="">Discuss a similar project</a></div>
 </div></div>
 <div class="pf" id="pf-sailor-australia"><div class="inner">
 <a class="close" href="#work" aria-label="Close">✕</a>
