@@ -550,6 +550,63 @@ body.dark .note a,body.dark #faq .wrap>p a{color:#2BE086}
 .hub small{font-size:12px}
 @media(max-width:600px){#services .core ul{columns:1!important}}
 .card li{break-inside:avoid}
+/* Brands we've worked with: mixed-size layout */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.bc{--d:0s;position:relative;display:flex;flex-direction:column;grid-column:span 12;min-width:0;background:#fff;border:1px solid rgba(10,40,25,.08);border-radius:28px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s,background-color .4s,opacity .7s ease var(--d),translate .7s cubic-bezier(.2,.7,.2,1) var(--d)}
+.bc:nth-child(even){--d:.1s}
+body.dark .bc{background:#0B110E;border-color:rgba(255,255,255,.1)}
+.bc:hover{transform:translateY(-4px);border-color:rgba(2,196,99,.4);box-shadow:0 22px 50px rgba(10,40,25,.1)}
+body.dark .bc:hover{box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.bframe{margin:12px 12px 0;border-radius:18px;overflow:hidden;border:1px solid rgba(10,40,25,.08);background:#F1F4F2}
+body.dark .bframe{border-color:rgba(255,255,255,.1);background:#121A16}
+.bbar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#F4F7F5;border-bottom:1px solid rgba(10,40,25,.06)}
+body.dark .bbar{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.08)}
+.bbar i{width:9px;height:9px;border-radius:50%;background:#D5DDD8}
+body.dark .bbar i{background:rgba(255,255,255,.2)}
+.bbar span{margin-left:8px;font-size:12.5px;color:#4A544F;background:#fff;padding:2px 12px;border-radius:99px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.dark .bbar span{background:rgba(255,255,255,.08);color:#B4BEB8}
+.bimg{aspect-ratio:1366/820;overflow:hidden}
+.bimg img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.bc:hover .bimg img{transform:scale(1.04)}
+.binfo{display:flex;flex-direction:column;flex:1;padding:24px 28px 28px}
+.bc h3{font-family:"Space Grotesk";font-size:clamp(24px,2.3vw,32px);line-height:1.1;letter-spacing:-.01em;color:var(--text)}
+.bc .bkind{color:var(--muted);font-size:15px;margin-top:6px}
+.binfo>p:not(.bkind){color:var(--muted);font-size:15px}
+.bact{margin-top:auto;padding-top:20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.bc .more{margin-top:0}
+.bc .more::after{content:"";position:absolute;inset:0;z-index:1}
+.bc .btn{position:relative;z-index:2}
+.bc:has(.more:focus-visible){outline:3px solid #02C463;outline-offset:3px}
+.bc .more:focus-visible{outline:none;text-decoration:underline}
+.bc .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bc-ast{background:#07291A!important;border-color:#0E3B26!important}
+.bc-ast h3{color:#fff}
+.bc-ast .bkind,.bc-ast .binfo>p{color:#B3CDBF!important}
+.bstat{padding:30px 28px 0}
+.bnum b{display:block;font-family:"Space Grotesk";font-size:clamp(68px,7.5vw,108px);font-weight:700;line-height:.92;letter-spacing:-.035em;color:#2BE086}
+.bnum span{display:block;margin-top:12px;font-size:15px;line-height:1.45;color:#DDEDE3;max-width:32ch}
+.bbars{display:flex;align-items:flex-end;gap:5px;height:96px;margin:24px 0 10px;padding-bottom:1px;border-bottom:1px solid rgba(255,255,255,.14)}
+.bbars i{flex:1;height:var(--h);border-radius:4px 4px 1px 1px;background:rgba(43,224,134,.38);transform-origin:bottom;transition:transform .9s cubic-bezier(.2,.7,.2,1) calc(var(--i)*45ms + .25s),background-color .3s}
+.bbars i.top{background:#2BE086}
+.bc-ast:hover .bbars i{background-color:rgba(43,224,134,.6)}
+.bc-ast:hover .bbars i.top{background-color:#5BF0A6}
+.bsrc{font-size:13px;color:#9DBDAB}
+.bc-ast .chip{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.18)!important;color:#D7EDE0!important}
+.bc-ast .more{color:#2BE086!important}
+.bc-ast .btn-g{background:rgba(255,255,255,.1)!important;color:#fff!important;border-color:rgba(255,255,255,.28)!important;box-shadow:none!important}
+.bc-ast .btn-g:hover{border-color:#2BE086!important}
+.bc-up .bup{display:block;color:#14A800}
+body.dark .bc-up .bup{color:#6FDA44}
+.bquote p{font-family:"Space Grotesk";font-size:clamp(26px,2.7vw,36px);font-weight:500;line-height:1.15;letter-spacing:-.01em;color:var(--text)!important;text-indent:-.42em;margin:22px 0 10px}
+.bquote footer{font-size:14px;color:var(--muted);margin-bottom:28px}
+.bc-up h3{font-size:22px}
+#work.wanim .bc{opacity:0;translate:0 28px}
+#work.wanim .bc.in{opacity:1;translate:0 0}
+#work.wanim .bc-ast:not(.in) .bbars i{transform:scaleY(0)}
+@media(min-width:700px){.bc{grid-column:span 6}.bc-cp,.bc-up{grid-column:span 12}}
+@media(min-width:1000px){.bc-cp,.bc-cm,.bc-gl{grid-column:span 7}.bc-ast,.bc-sa,.bc-up{grid-column:span 5}}
+@media(max-width:520px){.bento{gap:16px}.binfo{padding:20px 20px 22px}.bstat{padding:24px 20px 0}.bc{border-radius:24px}}
+@media(prefers-reduced-motion:reduce){.bc:hover{transform:none}.bc:hover .bimg img{transform:none}.bbars i{transition:none}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="ukc"><rect width="15" height="7.5"/></clipPath></defs></svg>
@@ -601,45 +658,68 @@ body.dark .note a,body.dark #faq .wrap>p a{color:#2BE086}
 <section id="work" style="background:#060A08"><div class="wrap">
   <h2 class="sh">Brands we've worked with</h2>
   <p class="sub">A selection of client projects across printing, apparel, fashion accessories, skincare and data automation.</p>
-  <div class="work">
-    <div class="case" onclick="if(!event.target.closest('a')) location.hash='charles-prints'" style="cursor:pointer"><div class="vis shot"><img loading="lazy" src="shots/charles-prints.jpg" alt="Charles Prints website home page"></div><div class="info">
-      <h3>Charles Prints — Custom garment printing</h3>
-      <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip">Custom website</span><span class="chip">AI automation</span><span class="chip">Maintenance</span></div>
-      <p>A custom-built website for a DTF printing and embroidery business, plus an AI auto-reply system that answers customer messages across Messenger, Instagram and email.</p>
-      <a class="more" href="#charles-prints">View project</a> <a class="btn btn-g" href="#contact" data-project="Charles Prints" data-service="New website">Get a website quote</a>
-    </div></div>
-    <div class="case" onclick="if(!event.target.closest('a')) location.hash='sailor-australia'" style="cursor:pointer"><div class="vis shot"><img loading="lazy" src="shots/sailor-australia.jpg" alt="Sailor Australia website home page"></div><div class="info">
-      <h3>Sailor Australia — Men's accessories</h3>
-      <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip">Shopify</span><span class="chip">E-commerce</span></div>
-      <p>An online store for ties, bow ties, cufflinks and suits, built to help men find the finishing touch for weddings, events and work.</p>
-      <a class="more" href="#sailor-australia">View project</a> <a class="btn btn-g" href="#contact" data-project="Sailor Australia" data-service="New website">Get a store quote</a>
-    </div></div>
-    <div class="case" onclick="if(!event.target.closest('a')) location.hash='astorion'" style="cursor:pointer"><div class="vis shot"><img loading="lazy" src="shots/astorion.jpg" alt="Astorion website home page"></div><div class="info">
-      <h3>Astorion — Wholesale blank apparel</h3>
-      <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip">Meta Ads</span><span class="chip">Shopify</span><span class="chip">17.3× avg blended ROAS, Oct 2025 – Oct 2026</span></div>
-      <p>A wholesale and retail Shopify store for blank tees, polos, hoodies and workwear, serving print shops and uniform suppliers across Australia. We ran its Meta ads from March 2025 to October 2026. Monthly ROAS tracking covers October 2025 to October 2026, from Shopify sales reports and Meta ad invoices.</p>
-      <a class="more" href="#astorion">View project</a> <a class="btn btn-g" href="#contact" data-project="Astorion" data-service="Performance marketing">Get an ads quote</a>
-    </div></div>
-    <article class="case" id="glomelo-card"><div class="vis shot"><img loading="lazy" src="shots/glomelo.jpg" alt="Glomelo skincare product collection"></div><div class="info">
-      <h3>Glomelo — Korean skincare</h3>
-      <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 18" width="22" height="13" aria-hidden="true"><rect width="30" height="18" fill="#006a4e"/><circle cx="13.5" cy="9" r="6" fill="#f42a41"/></svg>Bangladesh</span></div>
-      <p>Glomelo is a Bangladesh-based online store for Korean skincare, with a focus on product authenticity.</p>
-      <a class="more" href="#glomelo">View project</a> <a class="btn btn-g" href="#contact" data-project="Glomelo" data-service="">Discuss a similar project</a>
-    </div></article>
-    <div class="case" onclick="if(!event.target.closest('a')) location.hash='cavemart'" style="cursor:pointer"><div class="vis shot"><img loading="lazy" src="shots/cavemart.webp" width="1366" height="820" alt="Cavemart website home page"></div><div class="info">
-      <h3>Cavemart — Curated lifestyle goods</h3>
-      <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 18" width="22" height="13" aria-hidden="true"><rect width="30" height="18" fill="#006a4e"/><circle cx="13.5" cy="9" r="6" fill="#f42a41"/></svg>Bangladesh</span><span class="chip">Custom website</span><span class="chip">E-commerce</span></div>
-      <p>An online store we built for a Dhaka brand selling statement socks, fanny packs, silicone bags and tin storage boxes, with a mix-and-match sock bundle builder and delivery across Bangladesh.</p>
-      <a class="more" href="#cavemart">View project</a> <a class="btn btn-g" href="#contact" data-project="Cavemart" data-service="New website">Get a store quote</a>
-    </div></div>
-    <div class="case" onclick="if(!event.target.closest('a')) location.hash='data-automation'" style="cursor:pointer"><div class="vis shot" style="display:grid;place-items:center;background:#103a32"><svg width="36%" fill="#6FDA44" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Upwork</title><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg></div><div class="info">
-      <h3>Excel &amp; Google Sheets automation — Upwork clients</h3>
-      <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#fff"/><path d="M0 .6h30M0 2.9h30M0 5.2h30M0 7.5h30M0 9.8h30M0 12.1h30M0 14.4h30" stroke="#b31942" stroke-width="1.15"/><rect width="12" height="8" fill="#24447a"/><path d="M1 2h10M1 4h10M1 6h10" stroke="white" stroke-dasharray="1 1"/></svg>USA</span><span class="chip">Excel VBA</span><span class="chip">Google Sheets</span><span class="chip">5.0 ★ from 5 Upwork ratings</span></div>
-      <p>Spreadsheet automation, data clean-up and reporting for clients in Australia and the United States on Upwork.</p>
-      <p style="margin-top:10px;font-style:italic;text-indent:-.42em">“The end result is great, so thank you!” — James C., Upwork client</p>
-      <a class="more" href="#data-automation">View project</a> <a class="btn btn-g" href="#contact" data-project="J Wagner’s Google Sheets tracker" data-service="Automation">Get a tracker quote</a>
-    </div></div>
+  <div class="bento">
+    <article class="bc bc-cp">
+      <div class="bframe"><div class="bbar" aria-hidden="true"><i></i><i></i><i></i><span>charlesprints.com.au</span></div><div class="bimg"><img loading="lazy" decoding="async" src="shots/charles-prints.jpg" width="1366" height="820" alt="Charles Prints website home page"></div></div>
+      <div class="binfo">
+        <h3>Charles Prints</h3><p class="bkind">Custom garment printing</p>
+        <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip">Custom website</span><span class="chip">AI automation</span><span class="chip">Maintenance</span></div>
+        <p>A custom-built website for a DTF printing and embroidery business, plus an AI auto-reply system that answers customer messages across Messenger, Instagram and email.</p>
+        <div class="bact"><a class="more" href="#charles-prints">View project<span class="sr"> for Charles Prints</span></a><a class="btn btn-g" href="#contact" data-project="Charles Prints" data-service="New website">Get a website quote</a></div>
+      </div>
+    </article>
+    <article class="bc bc-ast">
+      <div class="bstat">
+        <p class="bnum"><b>17.3×</b><span>average monthly blended ROAS on Meta ads, October 2025 to October 2026</span></p>
+        <div class="bbars" role="img" aria-label="Monthly blended ROAS for Astorion from October 2025 to October 2026, from 7.6× to 26.2×"><i style="--h:62.1%;--i:0"></i><i style="--h:42.1%;--i:1"></i><i style="--h:25.4%;--i:2"></i><i style="--h:35.4%;--i:3"></i><i style="--h:50.4%;--i:4"></i><i style="--h:49.7%;--i:5"></i><i style="--h:66.3%;--i:6"></i><i style="--h:70.5%;--i:7"></i><i style="--h:61.7%;--i:8"></i><i style="--h:59.5%;--i:9"></i><i class="top" style="--h:87.2%;--i:10"></i><i style="--h:54.2%;--i:11"></i><i style="--h:83.5%;--i:12"></i></div>
+        <p class="bsrc">Shopify sales ÷ Meta ad spend, 13 months</p>
+      </div>
+      <div class="binfo">
+        <h3>Astorion</h3><p class="bkind">Wholesale blank apparel</p>
+        <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip">Meta Ads</span><span class="chip">Shopify</span></div>
+        <p>A wholesale and retail Shopify store for blank tees, polos, hoodies and workwear across Australia. We ran its Meta ads from March 2025 to October 2026.</p>
+        <div class="bact"><a class="more" href="#astorion">View project<span class="sr"> for Astorion</span></a><a class="btn btn-g" href="#contact" data-project="Astorion" data-service="Performance marketing">Get an ads quote</a></div>
+      </div>
+    </article>
+    <article class="bc bc-sa">
+      <div class="bframe"><div class="bbar" aria-hidden="true"><i></i><i></i><i></i><span>sailoraustralia.com.au</span></div><div class="bimg"><img loading="lazy" decoding="async" src="shots/sailor-australia.jpg" width="1366" height="820" alt="Sailor Australia website home page"></div></div>
+      <div class="binfo">
+        <h3>Sailor Australia</h3><p class="bkind">Men's accessories</p>
+        <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip">Shopify</span><span class="chip">E-commerce</span></div>
+        <p>An online store for ties, bow ties, cufflinks and suits, built to help men find the finishing touch for weddings, events and work.</p>
+        <div class="bact"><a class="more" href="#sailor-australia">View project<span class="sr"> for Sailor Australia</span></a><a class="btn btn-g" href="#contact" data-project="Sailor Australia" data-service="New website">Get a store quote</a></div>
+      </div>
+    </article>
+    <article class="bc bc-cm">
+      <div class="bframe"><div class="bbar" aria-hidden="true"><i></i><i></i><i></i><span>cavemart.store</span></div><div class="bimg"><img loading="lazy" decoding="async" src="shots/cavemart.webp" width="1366" height="820" alt="Cavemart website home page"></div></div>
+      <div class="binfo">
+        <h3>Cavemart</h3><p class="bkind">Curated lifestyle goods</p>
+        <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 18" width="22" height="13" aria-hidden="true"><rect width="30" height="18" fill="#006a4e"/><circle cx="13.5" cy="9" r="6" fill="#f42a41"/></svg>Bangladesh</span><span class="chip">Custom website</span><span class="chip">E-commerce</span></div>
+        <p>An online store we built for a Dhaka brand selling statement socks, fanny packs, silicone bags and tin storage boxes, with a mix-and-match sock bundle builder and delivery across Bangladesh.</p>
+        <div class="bact"><a class="more" href="#cavemart">View project<span class="sr"> for Cavemart</span></a><a class="btn btn-g" href="#contact" data-project="Cavemart" data-service="New website">Get a store quote</a></div>
+      </div>
+    </article>
+    <article class="bc bc-gl">
+      <div class="bframe"><div class="bimg"><img loading="lazy" decoding="async" src="shots/glomelo.jpg" width="1344" height="768" alt="Glomelo skincare product collection"></div></div>
+      <div class="binfo">
+        <h3>Glomelo</h3><p class="bkind">Korean skincare</p>
+        <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 18" width="22" height="13" aria-hidden="true"><rect width="30" height="18" fill="#006a4e"/><circle cx="13.5" cy="9" r="6" fill="#f42a41"/></svg>Bangladesh</span></div>
+        <p>Glomelo is a Bangladesh-based online store for Korean skincare, with a focus on product authenticity.</p>
+        <div class="bact"><a class="more" href="#glomelo">View project<span class="sr"> for Glomelo</span></a><a class="btn btn-g" href="#contact" data-project="Glomelo" data-service="">Discuss a similar project</a></div>
+      </div>
+    </article>
+    <article class="bc bc-up">
+      <div class="binfo">
+        <svg class="bup" width="72" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Upwork</title><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
+        <blockquote class="bquote"><p>“The end result is great, so thank you!”</p><footer>James C., Upwork client</footer></blockquote>
+        <h3>Excel &amp; Google Sheets automation</h3><p class="bkind">Upwork clients</p>
+        <div class="chips"><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#012169"/><g clip-path="url(#ukc)"><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#fff" stroke-width="1.5"/><path d="M0 0l15 7.5M15 0L0 7.5" stroke="#C8102E" stroke-width=".6"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#fff" stroke-width="2.5"/><path d="M7.5 0v7.5M0 3.75h15" stroke="#C8102E" stroke-width="1.5"/></g><g fill="#fff"><circle cx="7.5" cy="11.3" r="1.5"/><circle cx="22.5" cy="12.6" r=".75"/><circle cx="22.5" cy="2.4" r=".75"/><circle cx="19.2" cy="6.3" r=".75"/><circle cx="25.6" cy="5.4" r=".75"/><circle cx="24" cy="8.6" r=".45"/></g></svg>Australia</span><span class="chip loc"><svg class="flag" viewBox="0 0 30 15" width="22" height="11" aria-hidden="true"><rect width="30" height="15" fill="#fff"/><path d="M0 .6h30M0 2.9h30M0 5.2h30M0 7.5h30M0 9.8h30M0 12.1h30M0 14.4h30" stroke="#b31942" stroke-width="1.15"/><rect width="12" height="8" fill="#24447a"/><path d="M1 2h10M1 4h10M1 6h10" stroke="white" stroke-dasharray="1 1"/></svg>USA</span><span class="chip">Excel VBA</span><span class="chip">Google Sheets</span><span class="chip">5.0 ★ from 5 Upwork ratings</span></div>
+        <p>Spreadsheet automation, data clean-up and reporting for clients in Australia and the United States on Upwork.</p>
+        <div class="bact"><a class="more" href="#data-automation">View project<span class="sr"> for Excel and Google Sheets automation</span></a><a class="btn btn-g" href="#contact" data-project="J Wagner’s Google Sheets tracker" data-service="Automation">Get a tracker quote</a></div>
+      </div>
+    </article>
   </div>
+<script>(()=>{const s=document.getElementById('work');if(!s||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;s.classList.add('wanim');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});s.querySelectorAll('.bc').forEach(c=>io.observe(c))})()</script>
 </div></section>
 
 
