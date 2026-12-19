@@ -895,7 +895,7 @@ f.addEventListener('submit',function(e){e.preventDefault();if(sb.disabled)return
   if(!window.WEB3FORMS_KEY){fallback();return;}
   sb.disabled=true;sb.textContent='Sending…';
   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:window.WEB3FORMS_KEY,botcheck:f.botcheck.checked,subject:'Vectorization request from '+n,from_name:'The ScaleUp 360 website',replyto:m,message:body})})
-  .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;d.classList.add('sent');track('vector_request_submit');})
+  .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;d.classList.add('sent');track('vector_request_submit');window.dataLayer.push({event:'generate_lead',form_type:'vectorization'});})
   .catch(fallback);
 });
 })();</script>
@@ -1455,7 +1455,7 @@ fn.onclick=function(){
   fn.disabled=true;fn.textContent='Sending…';
   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
     body:JSON.stringify({access_key:WEB3FORMS_KEY,botcheck:f.botcheck.checked,subject:'New quote request — '+f.name.value,from_name:'The ScaleUp 360 website',replyto:f.email.value,message:body})})
-  .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;track('quote_submit');
+  .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;track('quote_submit');window.dataLayer.push({event:'generate_lead',form_type:'quote',quote_project:project||'General',quote_services:svc().join(', ')});
     f.querySelectorAll('.fs,.qnav,.stp,.sum,.err').forEach(function(x){x.style.display='none'});
     ok.innerHTML='<span style="font-size:22px">✓ Thanks!</span><br>Your enquiry is in. We\'ll reply by email.';})
   .catch(function(){fn.disabled=false;fn.textContent='Send enquiry ✓';fallback();});
