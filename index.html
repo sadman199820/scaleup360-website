@@ -496,6 +496,7 @@ footer .tm{flex-basis:100%;font-size:12px;opacity:.7}
 .lb .box{max-width:none;max-height:none;display:grid;place-items:center;min-height:0}
 .lb .box iframe{border:0;display:block;border-radius:18px;background:#000}
 .lb .box.is-reel iframe{width:min(92vw,420px,calc((100svh - 170px)*9/16));aspect-ratio:9/16;height:auto}
+.lb .box.is-reel video{width:min(92vw,420px);max-height:calc(100svh - 170px);height:auto;background:#000}
 .lb .box.is-video iframe{width:min(1000px,94vw,calc((100svh - 170px)*16/9));aspect-ratio:16/9;height:auto}
 .lb .box img,.lb .box video{max-width:min(94vw,1000px);max-height:calc(100svh - 170px);border-radius:18px;display:block}
 .lbnav{display:flex;align-items:center;gap:18px;color:#fff;font:600 14px Inter,sans-serif}
@@ -683,9 +684,9 @@ body.dark .cw-nav button{background:rgba(255,255,255,.06);border-color:rgba(255,
 .cw-reels{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 2px 6px;margin:0 -2px 44px;-webkit-overflow-scrolling:touch}
 .cw-reels::-webkit-scrollbar{display:none}
 .cw-reel{flex:0 0 200px;aspect-ratio:9/16;position:relative;border-radius:18px;overflow:hidden;scroll-snap-align:start;cursor:pointer;border:0;padding:0;background:#0A0F0C;color:#fff;text-align:left;font:inherit}
-.cw .cw-reel img[width],.cw-reel iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;display:block}
-.cw-reel iframe{pointer-events:none;opacity:0;transition:opacity .3s}
-.cw-reel iframe.on{opacity:1}
+.cw .cw-reel img[width],.cw-reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;display:block}
+.cw-reel video{pointer-events:none;opacity:0;transition:opacity .3s}
+.cw-reel video.on{opacity:1}
 .cw-reel .cw-meta{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 14px;background:linear-gradient(to top,rgba(0,0,0,.78),rgba(0,0,0,0));z-index:1}
 .cw-meta b{display:block;font:600 12px Inter,sans-serif;letter-spacing:.02em;color:#B9F5D2;margin-bottom:3px}
 .cw-meta span{display:block;font:600 14px/1.3 Inter,sans-serif}
@@ -705,7 +706,7 @@ body.dark .cw-st{background:#111a15}
 @media(hover:none){.cw-st .cw-meta{opacity:1;padding-top:28px}.cw-st:not(.big) .cw-meta span{display:none}}
 @media(max-width:820px){.cw-statics{grid-template-columns:repeat(2,1fr);gap:10px}.cw-reel{flex-basis:46%}.cw-nav{display:none}}
 @media(max-width:520px){.cw-reel{flex-basis:62%}.cw-reels{margin-right:-24px;padding-right:24px}}
-@media(prefers-reduced-motion:reduce){.cw-st img,.cw-reel iframe{transition:none}.cw-st:hover img{transform:none}}
+@media(prefers-reduced-motion:reduce){.cw-st img,.cw-reel video{transition:none}.cw-st:hover img{transform:none}}
 /* ===== Vectorization ===== */
 #vector{padding:72px 0 84px}
 .vx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
@@ -1031,7 +1032,6 @@ m.addEventListener('dragstart',e=>e.preventDefault());})()</script>
   <div class="cw" id="creative-work" aria-label="Creative work">
     <div class="cw-top">
       <div class="cw-chips" role="group" aria-label="Filter by brand"><button type="button" data-b="all" aria-pressed="true">All brands</button><button type="button" data-b="Astorion" aria-pressed="false">Astorion</button><button type="button" data-b="Charles Prints" aria-pressed="false">Charles Prints</button><button type="button" data-b="Sailor Australia" aria-pressed="false">Sailor Australia</button></div>
-      <a class="more" href="https://www.youtube.com/playlist?list=PLXqG-a7DFnTw" target="_blank" rel="noopener">Full playlist on YouTube</a>
     </div>
     <div class="cw-row"><h3 class="cw-h">Reels and video ads <small id="cwRc"></small></h3><div class="cw-nav"><button type="button" id="cwPrev" aria-label="Scroll reels left">‹</button><button type="button" id="cwNext" aria-label="Scroll reels right">›</button></div></div>
     <div class="cw-reels" id="cwReels"></div>
@@ -1204,7 +1204,7 @@ m.addEventListener('dragstart',e=>e.preventDefault());})()</script>
 <div class="pbox"><h3>What we did</h3><ul><li>Meta ad campaigns managed from March 2025 to October 2026</li><li>Shopify store serving both wholesale and retail customers</li><li>Category structure for men, women and kids across all garment types</li><li>Product pages with fabric and GSM specs for trade buyers</li><li>Wholesale account application flow</li></ul></div>
 <div class="pbox gal" data-client="astorion"><h3>Our work</h3><div class="tabs"><button data-t="reels" class="on">Reels</button><button data-t="videos">Videos</button><button data-t="statics">Static posts</button></div><div class="mgrid reels"></div></div>
 <div class="csoc"><span>Follow Astorion</span><div class="soc"><a href="https://www.facebook.com/astorionau" target="_blank" rel="noopener" aria-label="Astorion on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2h-3a5 5 0 0 0-5 5v3H6v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://www.instagram.com/astorionaustralia" target="_blank" rel="noopener" aria-label="Astorion on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.threads.com/@astorionaustralia" target="_blank" rel="noopener" aria-label="Astorion on Threads" title="Threads"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16.1 11.4c-.1-.05-.2-.1-.3-.14-.18-3.2-1.95-5.04-4.9-5.06h-.04c-1.77 0-3.24.75-4.15 2.12l1.62 1.11c.68-1.02 1.73-1.24 2.53-1.24h.03c1 .01 1.76.3 2.24.87.35.41.58 1 .7 1.73a12.6 12.6 0 0 0-2.85-.14c-2.86.16-4.7 1.84-4.58 4.16.06 1.18.65 2.19 1.66 2.85.85.56 1.95.83 3.09.77 1.51-.08 2.69-.66 3.52-1.71.63-.8 1.03-1.83 1.2-3.14.72.43 1.25 1 1.54 1.68.5 1.16.53 3.07-1.02 4.62-1.36 1.36-3 1.95-5.48 1.97-2.75-.02-4.83-.9-6.19-2.62C3.44 17.7 2.78 15.5 2.75 12.6c.03-2.9.69-5.1 1.97-6.73C6.08 4.15 8.16 3.27 10.91 3.25c2.77.02 4.89.9 6.3 2.63.69.84 1.21 1.9 1.56 3.14l1.9-.5c-.42-1.53-1.08-2.85-1.98-3.94C16.88 2.37 14.25 1.26 10.92 1.24h-.01C7.58 1.26 4.98 2.38 3.2 4.58 1.63 6.54.82 9.26.79 12.59v.02c.03 3.33.84 6.05 2.41 8.01 1.78 2.2 4.38 3.32 7.72 3.34h.01c2.97-.02 5.06-.8 6.79-2.52 2.26-2.26 2.19-5.1 1.44-6.84-.53-1.25-1.55-2.26-2.95-2.92zm-4.72 5.07c-1.26.07-2.57-.5-2.63-1.69-.05-.88.62-1.86 2.71-1.98.24-.02.47-.02.7-.02.76 0 1.47.08 2.12.22-.24 3.02-1.66 3.4-2.9 3.47z" stroke="none" fill="currentColor"/></svg></a></div></div>
-<div class="pcta"><a class="btn btn-g" href="/case-studies/astorion">Case study page</a><a class="btn btn-g" href="https://www.youtube.com/playlist?list=PLfyh66W0KQe4" target="_blank" rel="noopener">Watch full playlist ↗</a><a class="btn btn-p" href="https://astorion.com.au/" target="_blank" rel="noopener">Visit live site ↗</a><a class="btn btn-g" href="#contact" data-project="Astorion" data-service="Performance marketing">Get an ads quote</a></div>
+<div class="pcta"><a class="btn btn-g" href="/case-studies/astorion">Case study page</a><a class="btn btn-p" href="https://astorion.com.au/" target="_blank" rel="noopener">Visit live site ↗</a><a class="btn btn-g" href="#contact" data-project="Astorion" data-service="Performance marketing">Get an ads quote</a></div>
 </div></div>
 <div class="pf" id="pf-data-automation"><div class="inner">
 <a class="close" href="#work" aria-label="Close">✕</a>
@@ -1236,23 +1236,11 @@ m.addEventListener('dragstart',e=>e.preventDefault());})()</script>
 <script>
 (function(){
   var R=document.getElementById('cwReels'),S=document.getElementById('cwStatics');if(!R||!S)return;
+  /* Reels are served from /media/reels (video + poster). Add one: put name.mp4 and name.webp there, then add a line here. */
   var REELS=[
-    ["Charles Prints","OMNPtA8tgZI","DTF, embroidery and screen printing"],
-    ["Astorion","I8dVrTqfCJY","Premium black tee, up close"],
-    ["Sailor Australia","KzS0bfvtbXg","Statement cufflinks collection"],
-    ["Charles Prints","-q-Oteko6N0","Custom DTF polo for Pasta Città"],
-    ["Astorion","aQUsCXdbYCA","Sky blue piqué polo"],
-    ["Astorion","GVXInIKdUFA","Black hoodie winter ad"],
-    ["Astorion","XJX2G9jJe6A","Cream hoodie launch"],
-    ["Astorion","e918fv4PaH0","Premium basics"],
-    ["Astorion","NKEOCf3_4PI","3D blank apparel ad"],
-    ["Astorion","dV6C5DYIqlA","Workwear polo ad"],
-    ["Astorion","6rtN2c_qtwM","Seasonal apparel ad"],
-    ["Astorion","LL3y6_jy9bo","Lifestyle ad"],
-    ["Astorion","wJDh6YYYnbA","Wholesale blank apparel ad"],
-    ["Astorion","WKZEr93INBs","Bulk T-shirt and polo ad"],
-    ["Astorion","nVv3nbP4R3c","Polo shirt ad"],
-    ["Astorion","LjOzRkLOuuA","T-shirt ad"]
+    ["Astorion","astorion-black-tee","Premium black tee, up close"],
+    ["Astorion","astorion-cream-hoodie","Cream hoodie launch"],
+    ["Astorion","astorion-bulk-polo","Bulk polo pricing ad"]
   ];
   var STATICS=[
     ["Sailor Australia","sailor-cufflinks-crimson","Gold and crimson cufflinks",1],
@@ -1272,10 +1260,10 @@ m.addEventListener('dragstart',e=>e.preventDefault());})()</script>
     ["Astorion","astorion-tee-200gsm","200 GSM cotton tee"]
   ];
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
-  var reels=REELS.map(function(r){return {brand:r[0],yt:'https://youtube.com/shorts/'+r[1],id:r[1],cap:r[0]+' | '+r[2],t:r[2]}});
+  var reels=REELS.map(function(r){return {brand:r[0],src:'media/reels/'+r[1]+'.mp4',poster:'media/reels/'+r[1]+'.webp',cap:r[0]+' | '+r[2],t:r[2]}});
   var stats=STATICS.map(function(s){return {brand:s[0],src:'media/creative/'+s[1]+'.webp',thumb:'media/creative/'+s[1]+'-540.webp',cap:s[0]+' | '+s[2],t:s[2],big:!!s[3]}});
   reels.forEach(function(m){var b=document.createElement('button');b.type='button';b.className='cw-reel';b.dataset.b=m.brand;b.setAttribute('aria-label','Play reel: '+m.cap);
-    b.innerHTML='<img loading="lazy" decoding="async" src="https://i.ytimg.com/vi/'+m.id+'/hqdefault.jpg" alt="" width="480" height="360"><span class="cw-pl" aria-hidden="true">▶</span><span class="cw-meta"><b>'+esc(m.brand)+'</b><span>'+esc(m.t)+'</span></span>';
+    b.innerHTML='<img loading="lazy" decoding="async" src="'+m.poster+'" alt="" width="540" height="960"><span class="cw-pl" aria-hidden="true">▶</span><span class="cw-meta"><b>'+esc(m.brand)+'</b><span>'+esc(m.t)+'</span></span>';
     m.el=b;R.appendChild(b);});
   stats.forEach(function(m){var b=document.createElement('button');b.type='button';b.className='cw-st'+(m.big?' big':'');b.dataset.b=m.brand;b.setAttribute('aria-label','View: '+m.cap);
     b.innerHTML='<img loading="lazy" decoding="async" src="'+(m.big?m.src:m.thumb)+'" alt="'+esc(m.cap)+'" width="1080" height="1080"><span class="cw-meta"><b>'+esc(m.brand)+'</b><span>'+esc(m.t)+'</span></span>';
@@ -1283,7 +1271,7 @@ m.addEventListener('dragstart',e=>e.preventDefault());})()</script>
   function vis(list){return list.filter(function(m){return !m.el.hidden})}
   reels.forEach(function(m){m.el.onclick=function(){stop();var v=vis(reels);openLb('reels',m,v,v.indexOf(m))}});
   stats.forEach(function(m){m.el.onclick=function(){var v=vis(stats);openLb('statics',m,v,v.indexOf(m))}});
-  function counts(){var a=vis(reels).length,b=vis(stats).length;document.getElementById('cwRc').textContent='('+a+')';document.getElementById('cwSc').textContent='('+b+')';S.closest('.cw').querySelectorAll('.cw-row')[1].hidden=!b;S.hidden=!b;}
+  function counts(){var a=vis(reels).length,b=vis(stats).length;document.getElementById('cwRc').textContent='('+a+')';R.closest('.cw').querySelectorAll('.cw-row')[0].hidden=!a;R.hidden=!a;document.getElementById('cwSc').textContent='('+b+')';S.closest('.cw').querySelectorAll('.cw-row')[1].hidden=!b;S.hidden=!b;}
   document.querySelectorAll('.cw-chips button').forEach(function(c){c.onclick=function(){var k=c.dataset.b;
     document.querySelectorAll('.cw-chips button').forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
     reels.concat(stats).forEach(function(m){m.el.hidden=!(k==='all'||m.brand===k)});R.scrollLeft=0;counts();navState();}});
@@ -1295,12 +1283,11 @@ m.addEventListener('dragstart',e=>e.preventDefault());})()</script>
   R.addEventListener('scroll',navState,{passive:true});addEventListener('resize',navState);
   /* silent preview on hover (mouse only) */
   var cur=null,tm=0;
-  function stop(){clearTimeout(tm);if(cur){var f=cur.querySelector('iframe');f&&f.remove();cur.classList.remove('playing');cur=null}}
+  function stop(){clearTimeout(tm);if(cur){var f=cur.querySelector('video');f&&f.remove();cur.classList.remove('playing');cur=null}}
   if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
     reels.forEach(function(m){var b=m.el;
-      b.addEventListener('mouseenter',function(){stop();tm=setTimeout(function(){cur=b;var f=document.createElement('iframe');
-        f.src='https://www.youtube-nocookie.com/embed/'+m.id+'?autoplay=1&mute=1&controls=0&loop=1&playlist='+m.id+'&playsinline=1&rel=0&modestbranding=1&disablekb=1';
-        f.title=m.cap;f.tabIndex=-1;f.setAttribute('aria-hidden','true');f.allow='autoplay; encrypted-media';f.onload=function(){setTimeout(function(){f.classList.add('on')},350)};
+      b.addEventListener('mouseenter',function(){stop();tm=setTimeout(function(){cur=b;var f=document.createElement('video');
+        f.src=m.src;f.muted=true;f.loop=true;f.playsInline=true;f.autoplay=true;f.preload='auto';f.tabIndex=-1;f.setAttribute('aria-hidden','true');f.onplaying=function(){f.classList.add('on')};
         b.insertBefore(f,b.querySelector('.cw-pl'));b.classList.add('playing');},450)});
       b.addEventListener('mouseleave',stop);});}
   counts();navState();
@@ -1319,23 +1306,13 @@ document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;if(do
    statics = images (.jpg / .png / .webp)
    poster (optional) = thumbnail image for a video. cap (optional) = caption.
    Example: {src:"media/charles/reel1.mp4", poster:"media/charles/reel1.jpg", cap:"DTF promo reel"}
-   YouTube (reels or videos): just paste the link —
-   {yt:"https://youtube.com/shorts/XXXXXXXXXXX", cap:"DTF promo reel"}
-   {yt:"https://www.youtube.com/watch?v=XXXXXXXXXXX"}  or  {yt:"https://youtu.be/XXXXXXXXXXX"}
+   Videos are served from this site, not YouTube (YouTube embeds are blocked by the CSP in _headers).
 */
 function ytId(u){var m=String(u).match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([A-Za-z0-9_-]{11})/);return m?m[1]:'';}
 var MEDIA={
   "charles-prints":{reels:[],videos:[],statics:[]},
   "sailor-australia":{reels:[],videos:[],statics:[]},
-  "astorion":{reels:[
-    {yt:"https://youtube.com/shorts/NKEOCf3_4PI",cap:"3D blank apparel ad"},
-    {yt:"https://youtube.com/shorts/dV6C5DYIqlA",cap:"Workwear polo ad"},
-    {yt:"https://youtube.com/shorts/6rtN2c_qtwM",cap:"Seasonal apparel ad"},
-    {yt:"https://youtube.com/shorts/LL3y6_jy9bo",cap:"Lifestyle ad"},
-    {yt:"https://youtube.com/shorts/wJDh6YYYnbA",cap:"Wholesale blank apparel ad"},
-    {yt:"https://youtube.com/shorts/WKZEr93INBs",cap:"Bulk T-shirt & polo ad"},
-    {yt:"https://youtube.com/shorts/nVv3nbP4R3c",cap:"Polo shirt ad"},
-    {yt:"https://youtube.com/shorts/LjOzRkLOuuA",cap:"T-shirt ad"}],videos:[],statics:[]},
+  "astorion":{reels:[],videos:[],statics:[]},
   "data-automation":{reels:[],videos:[],statics:[
     {src:"media/data/monthly-category-hours.png",cap:"J Wagner | Volunteer hours by agency in Google Sheets"},
     {src:"media/data/before-after.jpg",cap:"VBA data extraction: before and after"},
@@ -1344,7 +1321,7 @@ var MEDIA={
     {src:"media/data/duration-tracker.webp",cap:"Purchase duration tracker"}]}
 };
 if(window.CWDATA){var CWK={"Astorion":"astorion","Charles Prints":"charles-prints","Sailor Australia":"sailor-australia"};
-  CWDATA.reels.slice(0,9).reverse().forEach(function(m){var g=MEDIA[CWK[m.brand]];if(g&&!g.reels.some(function(x){return ytId(x.yt)===m.id}))g.reels.unshift({yt:m.yt,cap:m.t})});
+  CWDATA.reels.forEach(function(m){var g=MEDIA[CWK[m.brand]];if(g)g.reels.push({src:m.src,poster:m.poster,cap:m.t})});
   CWDATA.stats.forEach(function(m){var g=MEDIA[CWK[m.brand]];if(g)g.statics.push({src:m.src,thumb:m.thumb,cap:m.t})});}
 var SHOW_PLACEHOLDERS=false; // set to false when you go live to hide empty tabs
 var PH={reels:4,videos:2,statics:6};
@@ -1364,7 +1341,7 @@ var LB={t:null,items:[],i:0,y:0};
 function lbRender(){var m=LB.items[LB.i],t=LB.t,b=document.getElementById('lbBox'),yt=document.getElementById('lbYt');
   b.className='box '+(t==='reels'?'is-reel':t==='videos'?'is-video':'is-img');
   if(m.yt){var id=ytId(m.yt);b.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" title="'+(m.cap||'Video').replace(/"/g,'')+'" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';yt.href='https://www.youtube.com/watch?v='+id;yt.style.display='';}
-  else{yt.style.display='none';b.innerHTML=t==='statics'?'<img src="'+m.src+'" alt="">':'<video src="'+m.src+'" controls autoplay playsinline></video>';}
+  else{yt.style.display='none';b.innerHTML=t==='statics'?'<img src="'+m.src+'" alt="">':'<video src="'+m.src+'"'+(m.poster?' poster="'+m.poster+'"':'')+' controls autoplay playsinline preload="metadata"></video>';}
   var n=LB.items.length;document.getElementById('lbNav').style.display=n>1?'':'none';document.getElementById('lbCount').textContent=(LB.i+1)+' / '+n;}
 function openLb(t,m,items,ix){LB.t=t;LB.items=items||[m];LB.i=ix||0;lbRender();
   LB.y=scrollY;document.body.classList.add('lb-open');document.getElementById('lb').classList.add('on');}
