@@ -85,7 +85,7 @@ input{accent-color:var(--accent)}
 #contact{background:var(--soft)}
 .contact-copy p{margin:22px 0;font-size:19px;max-width:31ch;letter-spacing:-.025em}
 .contact-copy a{display:block;width:fit-content;margin-top:12px}
-.said{margin-top:34px;padding-left:18px;border-left:3px solid var(--green);max-width:34ch}
+.said{padding-left:18px;border-left:3px solid var(--green);max-width:34ch}
 .said blockquote{margin:0;font-size:19px;letter-spacing:-.02em}
 .said figcaption{margin-top:8px;font-size:15px;color:var(--muted)}
 #contact .note{margin:16px 0 2px}
@@ -110,6 +110,11 @@ textarea{resize:vertical}
 #ok:not([hidden]){display:block;font-size:24px}
 #fb,#qback{text-decoration:underline;text-underline-offset:3px}
 
+@media(min-width:851px){
+  #contact .split{grid-template-rows:auto 1fr;row-gap:34px}
+  #f{grid-area:1/2/3/3}
+  .said{grid-area:2/1;align-self:start}
+}
 @media(max-width:1100px){
   .intro{grid-template-columns:62% 34%}
   .intro h1{font-size:7.85vw}
