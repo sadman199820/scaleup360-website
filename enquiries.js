@@ -37,9 +37,9 @@
 
   function contactInfo(form, error) {
     const {name, email} = form.elements;
-    if (!name.value.trim()) return invalid(name, error, 'Please enter your name.');
+    if (!name.value.trim()) return invalid(name, error, 'Please add your name so we know who we’re replying to.');
     if (!email.validity.valid || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value)) {
-      return invalid(email, error, 'Please enter a valid email address.');
+      return invalid(email, error, 'Please check your email address. We’ll need it to reply.');
     }
     return {name: name.value.trim(), address: email.value.trim()};
   }
@@ -71,8 +71,8 @@
     } catch {
       const link = document.createElement('a');
       link.href = 'mailto:' + email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
-      link.textContent = 'Send by email';
-      error.replaceChildren('We couldn’t confirm delivery. ', link, ' or contact ' + email + '.');
+      link.textContent = 'Send it by email';
+      error.replaceChildren('Sorry, we can’t tell if that reached us. ', link, ' or write to ' + email + '.');
       if (form.getClientRects().length) focusOn(link);
       return false;
     } finally {
@@ -143,7 +143,7 @@
       next.textContent = step ? 'Send enquiry' : 'Next';
       const choices = selected();
       byId('brief-label').textContent = choices.length === 1
-        ? prompts[choices[0]] : 'What would you like to achieve?';
+        ? prompts[choices[0]] : 'What are you hoping to get done?';
       summary.hidden = step === 0;
       summary.replaceChildren(...choices.map(value => {
         const item = document.createElement('span');
@@ -161,7 +161,7 @@
       }
       confirmation.hidden = true;
       project = reference;
-      context.textContent = project ? 'Project reference · ' + project : '';
+      context.textContent = project ? 'You were looking at ' + project + '.' : '';
       context.hidden = !project;
       started = false;
       boxes.forEach(box => { box.checked = choices.includes(box.value); });
@@ -196,7 +196,7 @@
       clearError(form, error);
       if (!selected().length) {
         show(0);
-        return invalid(boxes[0], error, 'Please choose at least one service.');
+        return invalid(boxes[0], error, 'Pick at least one so we know where to start.');
       }
       if (!step) {
         start();
@@ -205,7 +205,7 @@
         return;
       }
       const brief = form.elements.msg.value.trim();
-      if (!brief) return invalid(form.elements.msg, error, 'Please tell us a little about your project.');
+      if (!brief) return invalid(form.elements.msg, error, 'Tell us a little about your project first.');
       const person = contactInfo(form, error);
       if (!person) return;
       const message = [
@@ -222,7 +222,7 @@
       track('quote_submit', eventData());
       track('generate_lead', {form_type: 'quote', ...eventData()});
       for (const child of form.children) child.hidden = child !== confirmation;
-      confirmation.textContent = 'Thanks for your enquiry. We’ll reply by email.';
+      confirmation.textContent = 'Thanks, ' + person.name + '. We’ve got your message and we’ll email you back.';
       focusOn(confirmation);
     });
     return prepare;
@@ -336,7 +336,7 @@
       if (answers.type === 'b2b') list.push('aut');
       const priorities = [...new Set(list)].slice(0, 4);
       choices = priorities.map(key => options[key][0]);
-      byId('qintro').textContent = 'You can change these selections before you request a quote.';
+      byId('qintro').textContent = 'If something here doesn’t fit, you can change it before you ask for a quote.';
       byId('recs').replaceChildren(...priorities.map(key => {
         const item = document.createElement('div');
         item.className = 'rec';
